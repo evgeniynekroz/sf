@@ -45,43 +45,43 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇮 Финляндия — FREE",
-      "server": "95.216.182.174",
+      "tag": "🇳🇱 Нидерланды — FREE",
+      "server": "nl26.umarketvpn.pro",
       "server_port": 443,
-      "uuid": "dc8e0f03-beda-4101-84b4-1b6c84f6dbec",
+      "uuid": "318d9cc0-248f-4f44-b79a-1ba4fda95c08",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "www.aegon.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "K5KIrQJZH83V1G9MUOYlNy24_4Ntg8U_ngt5p7_EMFc",
-          "short_id": "29b55f87"
+          "public_key": "esH80_84Bccc0dulU0nNn5nDlkkRUt9xy7U5op-Gdhc",
+          "short_id": "cf71aa27e0f1b941"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🇵🇱 Польша — FREE",
-      "server": "201.58.178.236",
+      "tag": "🇫🇮 Финляндия — FREE",
+      "server": "31.77.138.5",
       "server_port": 443,
-      "uuid": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
+      "uuid": "55ba7b31-b0eb-4362-9c9b-fc53b0a53fab",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "lesson1.schoolpizorbz.xyz",
+        "server_name": "fi1.setlocation.top",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "AdOl7XVxVk4Yb_tBxjrG-FP5elV_V2MeI_6WVC4H41s",
-          "short_id": "d14566fcec627162"
+          "public_key": "A_h5ecRXxMPMJwSqT3Wzcs93TZrRmv1Wkb-9daHzngU",
+          "short_id": "8223daaa6d035100"
         }
       }
     },
@@ -182,8 +182,8 @@
       "tag": "⚡️ Авто-выбор (Лучший пинг)",
       "outbounds": [
         "🇩🇪 Германия — FREE",
+        "🇳🇱 Нидерланды — FREE",
         "🇫🇮 Финляндия — FREE",
-        "🇵🇱 Польша — FREE",
         "🇸🇪 Швеция — FREE",
         "🇪🇪 Эстония — FREE",
         "🇺🇸 Резерв #1 — FREE",
@@ -199,8 +199,8 @@
       "outbounds": [
         "⚡️ Авто-выбор (Лучший пинг)",
         "🇩🇪 Германия — FREE",
+        "🇳🇱 Нидерланды — FREE",
         "🇫🇮 Финляндия — FREE",
-        "🇵🇱 Польша — FREE",
         "🇸🇪 Швеция — FREE",
         "🇪🇪 Эстония — FREE",
         "🇺🇸 Резерв #1 — FREE",
