@@ -5,11 +5,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "153.52.87.7",
+          "address": "45.131.184.173",
           "port": 8443,
           "users": [
             {
-              "id": "5d8e8603-445e-4018-9efc-ff81ade99749",
+              "id": "5f2ed397-c31b-47c0-bc99-6301526de308",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -21,7 +21,7 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "de9.devtalks.pro",
+        "serverName": "de8.devtalks.pro",
         "publicKey": "FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8",
         "shortId": "7da3ba09a037e956",
         "fingerprint": "firefox"
@@ -34,11 +34,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "84.32.108.51",
+          "address": "nl-pool-rw-04.hpdata.click",
           "port": 443,
           "users": [
             {
-              "id": "ba354b38-6212-0001-822e-eb8eeb560bc5",
+              "id": "12755d63-ea77-4c60-ad26-0d83ae7a2fed",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -47,12 +47,12 @@
       ]
     },
     "streamSettings": {
-      "network": "tcp",
+      "network": "raw",
       "security": "reality",
       "realitySettings": {
-        "serverName": "nl-ams1.connect.accessboy.com",
-        "publicKey": "1TtWNQhTJr_3H7-ypMw4EiLzVxy22AzUtMiE5JmQMl4",
-        "shortId": "1c5869a95671bcb0",
+        "serverName": "wargaming.net",
+        "publicKey": "8O5GUxAy3ZldRJKKW6WirDwVYZNGY7ZS4b1sMeE8OSw",
+        "shortId": "7df9182c9163d8f3",
         "fingerprint": "firefox"
       }
     }
@@ -145,35 +145,6 @@
     }
   },
   {
-    "tag": "🇷🇺 Россия LTE — FREE",
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "37.228.91.218",
-          "port": 443,
-          "users": [
-            {
-              "id": "7174e769-b7e0-006e-860c-c3230a2d3eb6",
-              "encryption": "none",
-              "flow": "xtls-rprx-vision"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "security": "reality",
-      "realitySettings": {
-        "serverName": "mst18.salesmarketmsk.ru",
-        "publicKey": "Aj6Lfc0JKKROX46eHAQHlzrNpOTY9CKp7BcVj9cw8Ag",
-        "shortId": "75f8575e5396a2fe",
-        "fingerprint": "chrome"
-      }
-    }
-  },
-  {
     "tag": "🇺🇸 Резерв #1 — FREE",
     "protocol": "vless",
     "settings": {
@@ -203,16 +174,16 @@
     }
   },
   {
-    "tag": "🇬🇧 Резерв #2 — FREE",
+    "tag": "🇺🇸 Резерв #2 — FREE",
     "protocol": "vless",
     "settings": {
       "vnext": [
         {
-          "address": "104.164.82.74",
+          "address": "167.17.69.171",
           "port": 443,
           "users": [
             {
-              "id": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
+              "id": "00144519-7e0d-476b-8d28-435576af9262",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -224,9 +195,9 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "mother-earth.fyi",
-        "publicKey": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
-        "shortId": "",
+        "serverName": "www.cloudflare.com",
+        "publicKey": "ALT8hIGeZEhi0sQFbXP_ntBg8Xo-v7i0YCLrqTnBxRk",
+        "shortId": "0990d22f",
         "fingerprint": "chrome"
       }
     }
