@@ -1,16 +1,17 @@
 [
   {
-    "tag": "🇳🇱 Нидерланды — FREE",
+    "tag": "🇩🇪 Германия — FREE",
     "protocol": "vless",
     "settings": {
       "vnext": [
         {
-          "address": "51.15.16.68",
-          "port": 2053,
+          "address": "153.52.87.7",
+          "port": 8443,
           "users": [
             {
-              "id": "2e7c6265-6933-4a91-bd43-b4fd2e9566c8",
-              "encryption": "none"
+              "id": "5d8e8603-445e-4018-9efc-ff81ade99749",
+              "encryption": "none",
+              "flow": "xtls-rprx-vision"
             }
           ]
         }
@@ -20,10 +21,39 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "www.apple.com",
-        "publicKey": "nyBUWOwOLHOrVSomGfHaPjt-lgbSGk-XSv89voR6T3o",
-        "shortId": "e9272cf492b43a48",
-        "fingerprint": "chrome"
+        "serverName": "de9.devtalks.pro",
+        "publicKey": "FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8",
+        "shortId": "7da3ba09a037e956",
+        "fingerprint": "firefox"
+      }
+    }
+  },
+  {
+    "tag": "🇳🇱 Нидерланды — FREE",
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "84.32.108.51",
+          "port": 443,
+          "users": [
+            {
+              "id": "ba354b38-6212-0001-822e-eb8eeb560bc5",
+              "encryption": "none",
+              "flow": "xtls-rprx-vision"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "reality",
+      "realitySettings": {
+        "serverName": "nl-ams1.connect.accessboy.com",
+        "publicKey": "1TtWNQhTJr_3H7-ypMw4EiLzVxy22AzUtMiE5JmQMl4",
+        "shortId": "1c5869a95671bcb0",
+        "fingerprint": "firefox"
       }
     }
   },
@@ -115,45 +145,16 @@
     }
   },
   {
-    "tag": "🇪🇪 Эстония — FREE",
+    "tag": "🇷🇺 Россия LTE — FREE",
     "protocol": "vless",
     "settings": {
       "vnext": [
         {
-          "address": "195.123.213.28",
+          "address": "37.228.91.218",
           "port": 443,
           "users": [
             {
-              "id": "02fcc1a4-ee90-4970-8bbb-4ffaa8109d24",
-              "encryption": "none",
-              "flow": "xtls-rprx-vision"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "raw",
-      "security": "reality",
-      "realitySettings": {
-        "serverName": "www.cloudflare.com",
-        "publicKey": "NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo",
-        "shortId": "5c256336e3b673fa",
-        "fingerprint": "firefox"
-      }
-    }
-  },
-  {
-    "tag": "🇺🇸 Резерв #1 — FREE",
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "47.253.226.114",
-          "port": 443,
-          "users": [
-            {
-              "id": "055a1ce8-2a16-4a0d-a2c2-22826c9b2413",
+              "id": "7174e769-b7e0-006e-860c-c3230a2d3eb6",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -165,15 +166,15 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "www.cloudflare.com",
-        "publicKey": "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc",
-        "shortId": "",
+        "serverName": "mst18.salesmarketmsk.ru",
+        "publicKey": "Aj6Lfc0JKKROX46eHAQHlzrNpOTY9CKp7BcVj9cw8Ag",
+        "shortId": "75f8575e5396a2fe",
         "fingerprint": "chrome"
       }
     }
   },
   {
-    "tag": "🇺🇸 Резерв #2 — FREE",
+    "tag": "🇺🇸 Резерв #1 — FREE",
     "protocol": "vless",
     "settings": {
       "vnext": [
@@ -197,6 +198,35 @@
         "serverName": "www.apple.com",
         "publicKey": "8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To",
         "shortId": "a3a578ab",
+        "fingerprint": "chrome"
+      }
+    }
+  },
+  {
+    "tag": "🇬🇧 Резерв #2 — FREE",
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "104.164.82.74",
+          "port": 443,
+          "users": [
+            {
+              "id": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
+              "encryption": "none",
+              "flow": "xtls-rprx-vision"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "reality",
+      "realitySettings": {
+        "serverName": "mother-earth.fyi",
+        "publicKey": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
+        "shortId": "",
         "fingerprint": "chrome"
       }
     }
