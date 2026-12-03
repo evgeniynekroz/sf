@@ -34,26 +34,28 @@
     "settings": {
       "vnext": [
         {
-          "address": "13.141.37.4",
+          "address": "13.141.37.75",
           "port": 443,
           "users": [
             {
               "id": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-              "encryption": "none",
-              "flow": "xtls-rprx-vision"
+              "encryption": "none"
             }
           ]
         }
       ]
     },
     "streamSettings": {
-      "network": "tcp",
+      "network": "grpc",
       "security": "reality",
       "realitySettings": {
-        "serverName": "6bf329t.nl22.h1clayd.shop",
-        "publicKey": "p35RUaaaItuoyNiCrLpGeStBUpEJMSiZ2AajdfhhmiM",
-        "shortId": "92aee92130b46fe2",
+        "serverName": "9d8461g.nl18.h1clayd.click",
+        "publicKey": "XlAgXmtfWd-q1ONGwuDdA4x7J3g_jHgqqPE1nK5f6D4",
+        "shortId": "12fc100d0217c44e",
         "fingerprint": "firefox"
+      },
+      "grpcSettings": {
+        "serviceName": "7dbc047fd74c"
       }
     }
   },
@@ -92,13 +94,12 @@
     "settings": {
       "vnext": [
         {
-          "address": "153.56.229.123",
+          "address": "201.58.139.224",
           "port": 443,
           "users": [
             {
-              "id": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-              "encryption": "none",
-              "flow": "xtls-rprx-vision"
+              "id": "d667b167-9fb1-46b9-a1fc-0893028bc8da",
+              "encryption": "none"
             }
           ]
         }
@@ -108,9 +109,9 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "0d0f87t.pl9.h1clayd.click",
-        "publicKey": "57eW6nb0tDjR7IdxW689ovrBwKDjOsy7aXjYA4RdNWU",
-        "shortId": "9735c9b8cc6b0277",
+        "serverName": "6bab49t.pl4.h1clayd.click",
+        "publicKey": "pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8",
+        "shortId": "3fa7061ba75a8305",
         "fingerprint": "firefox"
       }
     }
@@ -145,16 +146,16 @@
     }
   },
   {
-    "tag": "🇧🇾 Резерв #1 — FREE",
+    "tag": "🇫🇷 Резерв #1 — FREE",
     "protocol": "vless",
     "settings": {
       "vnext": [
         {
-          "address": "e6d5a0g.nl1.h1clayd.click",
-          "port": 443,
+          "address": "152.228.139.33",
+          "port": 35108,
           "users": [
             {
-              "id": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
+              "id": "81dc0b61-f9fe-4ad6-8b4e-b8c067b73712",
               "encryption": "none"
             }
           ]
@@ -165,42 +166,44 @@
       "network": "grpc",
       "security": "reality",
       "realitySettings": {
-        "serverName": "e6d5a0g.nl1.h1clayd.click",
-        "publicKey": "rC0P9Nemb56CF3CeqfpFGtKWsHBiv4d_60oYXlMRUTI",
-        "shortId": "3b000ab2b01eaa42",
-        "fingerprint": "ios"
+        "serverName": "www.nvidia.com",
+        "publicKey": "X_lOw5Zz4SJBa1cRHV4dAq5msYE-ClY5-WNcBmBWRxg",
+        "shortId": "52add08b86a5ccea",
+        "fingerprint": "firefox"
       },
       "grpcSettings": {
-        "serviceName": "2b7274e5a1b6"
+        "serviceName": "grpc-common3"
       }
     }
   },
   {
-    "tag": "🇯🇵 Резерв #2 — FREE",
+    "tag": "🇺🇸 Резерв #2 — FREE",
     "protocol": "vless",
     "settings": {
       "vnext": [
         {
-          "address": "158.101.151.157",
+          "address": "216.219.92.98",
           "port": 443,
           "users": [
             {
-              "id": "66171cbe-0b4b-4b24-99f6-d5a822f4dc9a",
-              "encryption": "none",
-              "flow": "xtls-rprx-vision"
+              "id": "89424034-d8de-4173-98b6-ef0a85b8c98f",
+              "encryption": "none"
             }
           ]
         }
       ]
     },
     "streamSettings": {
-      "network": "raw",
+      "network": "grpc",
       "security": "reality",
       "realitySettings": {
-        "serverName": "www.microsoft.com",
-        "publicKey": "99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8",
-        "shortId": "684c7531e599dec0",
-        "fingerprint": "chrome"
+        "serverName": "020684g.us3.h1clayd.click",
+        "publicKey": "CgkhG28lA0ZMQcAXyPZKihXGGdQHCWnze0JBNnI193o",
+        "shortId": "49fc8f7b5d9f71ad",
+        "fingerprint": "firefox"
+      },
+      "grpcSettings": {
+        "serviceName": "7d66dffa43a4"
       }
     }
   }
