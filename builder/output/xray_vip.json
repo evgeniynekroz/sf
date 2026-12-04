@@ -5,11 +5,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "191.44.118.152",
+          "address": "201.4.100.9",
           "port": 443,
           "users": [
             {
-              "id": "8c0676ea-ac9f-4de5-9c6f-b0de31e38704",
+              "id": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -21,10 +21,39 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "node-de.webstealing.cc",
-        "publicKey": "9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc",
-        "shortId": "b07db271aacb7c23",
-        "fingerprint": "safari"
+        "serverName": "betmenvpn.store",
+        "publicKey": "D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA",
+        "shortId": "29ec2393169cc890",
+        "fingerprint": "firefox"
+      }
+    }
+  },
+  {
+    "tag": "🇳🇱 ⚡️ Нидерланды — Premium",
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "130.78.30.61",
+          "port": 443,
+          "users": [
+            {
+              "id": "d6517c1d-f348-4435-a82d-a8c0f6ceef5a",
+              "encryption": "none",
+              "flow": "xtls-rprx-vision"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "reality",
+      "realitySettings": {
+        "serverName": "www.odido.nl",
+        "publicKey": "3yIoPy1a8rdUazJ6uF1jIemqEKHjJX_mUSWA6zdu9R0",
+        "shortId": "8ee296ee2677db93",
+        "fingerprint": "chrome"
       }
     }
   },
@@ -137,11 +166,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "136.176.68.34",
+          "address": "104.164.82.74",
           "port": 443,
           "users": [
             {
-              "id": "dbf3f074-3b18-43f3-b82a-debd8c879c69",
+              "id": "b9bfa54d-bc44-4592-a6d6-89a9665d286f",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -153,9 +182,9 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "www.apple.com",
-        "publicKey": "Jcm0TjP_kw-KmJoiG5EGyY5sQ9RGeqlX9Ajd3ZCnSAo",
-        "shortId": "a6040129ad7f4b74",
+        "serverName": "mother-earth.fyi",
+        "publicKey": "SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc",
+        "shortId": "",
         "fingerprint": "chrome"
       }
     }
@@ -305,103 +334,45 @@
     }
   },
   {
-    "tag": "🇷🇺 Россия — Premium",
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "222.167.248.96",
-          "port": 443,
-          "users": [
-            {
-              "id": "e57b874a-f3d4-40be-8aa8-5b8b0b493e05",
-              "encryption": "none",
-              "flow": "xtls-rprx-vision"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "security": "reality",
-      "realitySettings": {
-        "serverName": "dipper-and-mabel.mult-fandom.ru",
-        "publicKey": "Z-v1tBIQpFBfedRUOeHovEVL6Y22KmrBrDWY23cgtAI",
-        "shortId": "4bd5aa582ceabfdd",
-        "fingerprint": "firefox"
-      }
-    }
-  },
-  {
-    "tag": "🇳🇱 ⚡️ Нидерланды — Premium",
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "nl27.umarketvpn.pro",
-          "port": 443,
-          "users": [
-            {
-              "id": "5ed9f5c9-1d49-4205-a8c5-edb59edbf005",
-              "encryption": "none",
-              "flow": "xtls-rprx-vision"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "security": "reality",
-      "realitySettings": {
-        "serverName": "nl27.umarketvpn.pro",
-        "publicKey": "hAjl54rSug_pllaOPwgZ-vcOxzuVrUbNhrES8YfPb1s",
-        "shortId": "4a15243f5a9c8029",
-        "fingerprint": "ios"
-      }
-    }
-  },
-  {
-    "tag": "🇰🇿 Казахстан — Premium",
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "c3h82xhny.denditop.site",
-          "port": 443,
-          "users": [
-            {
-              "id": "02d3da11-b621-4b38-8af5-4b83117cd713",
-              "encryption": "none",
-              "flow": "xtls-rprx-vision"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "security": "reality",
-      "realitySettings": {
-        "serverName": "c3h82xhny.denditop.site",
-        "publicKey": "TV1_HquAAEYsQoT8IAKif3DOCpxb0omm7hXzVG0_H20",
-        "shortId": "c36a92e068",
-        "fingerprint": "firefox"
-      }
-    }
-  },
-  {
     "tag": "🇷🇺 LTE #2 — Premium",
     "protocol": "vless",
     "settings": {
       "vnext": [
         {
-          "address": "45.67.215.59",
+          "address": "212.233.90.78",
           "port": 443,
           "users": [
             {
-              "id": "c00e621e-4292-4800-a9e4-a0e6c3e32534",
+              "id": "9548ef84-b54d-41dc-b17c-9da21d52ba82",
+              "encryption": "none",
+              "flow": "xtls-rprx-vision"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "reality",
+      "realitySettings": {
+        "serverName": "birch-ledger.justext.space",
+        "publicKey": "FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ",
+        "shortId": "2c6df23e",
+        "fingerprint": "edge"
+      }
+    }
+  },
+  {
+    "tag": "🇷🇺 LTE #3 — Premium",
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "212.233.89.105",
+          "port": 443,
+          "users": [
+            {
+              "id": "ad6d0d32-04dc-4b84-8177-60bb56df2fbb",
               "encryption": "none"
             }
           ]
@@ -412,8 +383,8 @@
       "network": "xhttp",
       "security": "tls",
       "tlsSettings": {
-        "serverName": "mama147.baklajann.ru",
-        "fingerprint": "chrome"
+        "serverName": "ad6d0d32.ferrin.uk",
+        "fingerprint": "firefox"
       }
     }
   },

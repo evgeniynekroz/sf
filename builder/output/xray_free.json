@@ -5,11 +5,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "191.44.118.152",
+          "address": "201.4.100.9",
           "port": 443,
           "users": [
             {
-              "id": "8c0676ea-ac9f-4de5-9c6f-b0de31e38704",
+              "id": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -21,10 +21,39 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "node-de.webstealing.cc",
-        "publicKey": "9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc",
-        "shortId": "b07db271aacb7c23",
-        "fingerprint": "safari"
+        "serverName": "betmenvpn.store",
+        "publicKey": "D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA",
+        "shortId": "29ec2393169cc890",
+        "fingerprint": "firefox"
+      }
+    }
+  },
+  {
+    "tag": "🇳🇱 Нидерланды — FREE",
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "130.78.30.61",
+          "port": 443,
+          "users": [
+            {
+              "id": "d6517c1d-f348-4435-a82d-a8c0f6ceef5a",
+              "encryption": "none",
+              "flow": "xtls-rprx-vision"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "reality",
+      "realitySettings": {
+        "serverName": "www.odido.nl",
+        "publicKey": "3yIoPy1a8rdUazJ6uF1jIemqEKHjJX_mUSWA6zdu9R0",
+        "shortId": "8ee296ee2677db93",
+        "fingerprint": "chrome"
       }
     }
   },
@@ -111,35 +140,6 @@
         "publicKey": "WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY",
         "shortId": "8bb8b79f1b956c75",
         "fingerprint": "chrome"
-      }
-    }
-  },
-  {
-    "tag": "🇳🇱 Нидерланды — FREE",
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "nl27.umarketvpn.pro",
-          "port": 443,
-          "users": [
-            {
-              "id": "5ed9f5c9-1d49-4205-a8c5-edb59edbf005",
-              "encryption": "none",
-              "flow": "xtls-rprx-vision"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "security": "reality",
-      "realitySettings": {
-        "serverName": "nl27.umarketvpn.pro",
-        "publicKey": "hAjl54rSug_pllaOPwgZ-vcOxzuVrUbNhrES8YfPb1s",
-        "shortId": "4a15243f5a9c8029",
-        "fingerprint": "ios"
       }
     }
   },
