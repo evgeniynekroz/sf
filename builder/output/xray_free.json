@@ -5,11 +5,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "201.4.100.9",
+          "address": "191.44.118.152",
           "port": 443,
           "users": [
             {
-              "id": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
+              "id": "8c0676ea-ac9f-4de5-9c6f-b0de31e38704",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -21,39 +21,10 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "betmenvpn.store",
-        "publicKey": "D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA",
-        "shortId": "29ec2393169cc890",
-        "fingerprint": "firefox"
-      }
-    }
-  },
-  {
-    "tag": "🇳🇱 Нидерланды — FREE",
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "130.78.30.61",
-          "port": 443,
-          "users": [
-            {
-              "id": "d6517c1d-f348-4435-a82d-a8c0f6ceef5a",
-              "encryption": "none",
-              "flow": "xtls-rprx-vision"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "security": "reality",
-      "realitySettings": {
-        "serverName": "www.odido.nl",
-        "publicKey": "3yIoPy1a8rdUazJ6uF1jIemqEKHjJX_mUSWA6zdu9R0",
-        "shortId": "8ee296ee2677db93",
-        "fingerprint": "chrome"
+        "serverName": "node-de.webstealing.cc",
+        "publicKey": "9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc",
+        "shortId": "b07db271aacb7c23",
+        "fingerprint": "edge"
       }
     }
   },
@@ -83,6 +54,35 @@
         "publicKey": "s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg",
         "shortId": "b6e0c5d0f2d5f45d",
         "fingerprint": "edge"
+      }
+    }
+  },
+  {
+    "tag": "🇵🇱 Польша — FREE",
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "pol.appict.vip",
+          "port": 3443,
+          "users": [
+            {
+              "id": "6b9e1acd-643a-446a-be0b-a59f85d8e9dc",
+              "encryption": "none",
+              "flow": "xtls-rprx-vision"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "reality",
+      "realitySettings": {
+        "serverName": "pol.appict.vip",
+        "publicKey": "8vrfebXwswqYHW9h2ow520lF9zPiiIwItTYukK8UzmI",
+        "shortId": "79967aaf8d65ffbf",
+        "fingerprint": "firefox"
       }
     }
   },

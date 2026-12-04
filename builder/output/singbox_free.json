@@ -25,42 +25,21 @@
     {
       "type": "vless",
       "tag": "🇩🇪 Германия — FREE",
-      "server": "201.4.100.9",
+      "server": "191.44.118.152",
       "server_port": 443,
-      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
+      "uuid": "8c0676ea-ac9f-4de5-9c6f-b0de31e38704",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "betmenvpn.store",
+        "server_name": "node-de.webstealing.cc",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "edge"
         },
         "reality": {
           "enabled": true,
-          "public_key": "D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA",
-          "short_id": "29ec2393169cc890"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇳🇱 Нидерланды — FREE",
-      "server": "130.78.30.61",
-      "server_port": 443,
-      "uuid": "d6517c1d-f348-4435-a82d-a8c0f6ceef5a",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.odido.nl",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "3yIoPy1a8rdUazJ6uF1jIemqEKHjJX_mUSWA6zdu9R0",
-          "short_id": "8ee296ee2677db93"
+          "public_key": "9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc",
+          "short_id": "b07db271aacb7c23"
         }
       }
     },
@@ -82,6 +61,27 @@
           "enabled": true,
           "public_key": "s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg",
           "short_id": "b6e0c5d0f2d5f45d"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇵🇱 Польша — FREE",
+      "server": "pol.appict.vip",
+      "server_port": 3443,
+      "uuid": "6b9e1acd-643a-446a-be0b-a59f85d8e9dc",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "pol.appict.vip",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "8vrfebXwswqYHW9h2ow520lF9zPiiIwItTYukK8UzmI",
+          "short_id": "79967aaf8d65ffbf"
         }
       }
     },
@@ -193,8 +193,8 @@
       "tag": "⚡️ Авто-выбор (Лучший пинг)",
       "outbounds": [
         "🇩🇪 Германия — FREE",
-        "🇳🇱 Нидерланды — FREE",
         "🇫🇮 Финляндия — FREE",
+        "🇵🇱 Польша — FREE",
         "🇸🇪 Швеция — FREE",
         "🇪🇪 Эстония — FREE",
         "🇷🇺 Россия LTE — FREE",
@@ -211,8 +211,8 @@
       "outbounds": [
         "⚡️ Авто-выбор (Лучший пинг)",
         "🇩🇪 Германия — FREE",
-        "🇳🇱 Нидерланды — FREE",
         "🇫🇮 Финляндия — FREE",
+        "🇵🇱 Польша — FREE",
         "🇸🇪 Швеция — FREE",
         "🇪🇪 Эстония — FREE",
         "🇷🇺 Россия LTE — FREE",
