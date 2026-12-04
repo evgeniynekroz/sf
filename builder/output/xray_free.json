@@ -29,37 +29,6 @@
     }
   },
   {
-    "tag": "🇳🇱 Нидерланды — FREE",
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "13.141.37.75",
-          "port": 443,
-          "users": [
-            {
-              "id": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
-              "encryption": "none"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "grpc",
-      "security": "reality",
-      "realitySettings": {
-        "serverName": "9d8461g.nl18.h1clayd.click",
-        "publicKey": "XlAgXmtfWd-q1ONGwuDdA4x7J3g_jHgqqPE1nK5f6D4",
-        "shortId": "12fc100d0217c44e",
-        "fingerprint": "firefox"
-      },
-      "grpcSettings": {
-        "serviceName": "7dbc047fd74c"
-      }
-    }
-  },
-  {
     "tag": "🇫🇮 Финляндия — FREE",
     "protocol": "vless",
     "settings": {
@@ -85,34 +54,6 @@
         "publicKey": "s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg",
         "shortId": "b6e0c5d0f2d5f45d",
         "fingerprint": "edge"
-      }
-    }
-  },
-  {
-    "tag": "🇵🇱 Польша — FREE",
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "201.58.139.224",
-          "port": 443,
-          "users": [
-            {
-              "id": "d667b167-9fb1-46b9-a1fc-0893028bc8da",
-              "encryption": "none"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "security": "reality",
-      "realitySettings": {
-        "serverName": "6bab49t.pl4.h1clayd.click",
-        "publicKey": "pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8",
-        "shortId": "3fa7061ba75a8305",
-        "fingerprint": "firefox"
       }
     }
   },
@@ -146,16 +87,16 @@
     }
   },
   {
-    "tag": "🇫🇷 Резерв #1 — FREE",
+    "tag": "🇪🇪 Эстония — FREE",
     "protocol": "vless",
     "settings": {
       "vnext": [
         {
-          "address": "152.228.139.33",
-          "port": 35108,
+          "address": "193.3.189.14",
+          "port": 443,
           "users": [
             {
-              "id": "81dc0b61-f9fe-4ad6-8b4e-b8c067b73712",
+              "id": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
               "encryption": "none"
             }
           ]
@@ -163,16 +104,71 @@
       ]
     },
     "streamSettings": {
-      "network": "grpc",
+      "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "www.nvidia.com",
-        "publicKey": "X_lOw5Zz4SJBa1cRHV4dAq5msYE-ClY5-WNcBmBWRxg",
-        "shortId": "52add08b86a5ccea",
-        "fingerprint": "firefox"
-      },
-      "grpcSettings": {
-        "serviceName": "grpc-common3"
+        "serverName": "ea3933t.fi1.h1clayd.click",
+        "publicKey": "WAUjpahuVwoBV0yxsKiEUQZC5lm5IGAm7DwRMAo6ogY",
+        "shortId": "8bb8b79f1b956c75",
+        "fingerprint": "chrome"
+      }
+    }
+  },
+  {
+    "tag": "🇳🇱 Нидерланды — FREE",
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "nl27.umarketvpn.pro",
+          "port": 443,
+          "users": [
+            {
+              "id": "5ed9f5c9-1d49-4205-a8c5-edb59edbf005",
+              "encryption": "none",
+              "flow": "xtls-rprx-vision"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "reality",
+      "realitySettings": {
+        "serverName": "nl27.umarketvpn.pro",
+        "publicKey": "hAjl54rSug_pllaOPwgZ-vcOxzuVrUbNhrES8YfPb1s",
+        "shortId": "4a15243f5a9c8029",
+        "fingerprint": "ios"
+      }
+    }
+  },
+  {
+    "tag": "🇺🇸 Резерв #1 — FREE",
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "18.144.176.31",
+          "port": 443,
+          "users": [
+            {
+              "id": "8251213a-d8d8-4386-990e-eb278943292d",
+              "encryption": "none",
+              "flow": "xtls-rprx-vision"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "reality",
+      "realitySettings": {
+        "serverName": "www.amd.com",
+        "publicKey": "fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o",
+        "shortId": "99d2b87fbd",
+        "fingerprint": "chrome"
       }
     }
   },
@@ -182,28 +178,26 @@
     "settings": {
       "vnext": [
         {
-          "address": "216.219.92.98",
+          "address": "67.209.184.133",
           "port": 443,
           "users": [
             {
-              "id": "89424034-d8de-4173-98b6-ef0a85b8c98f",
-              "encryption": "none"
+              "id": "96ebc166-565c-474f-9712-7990b55c368a",
+              "encryption": "none",
+              "flow": "xtls-rprx-vision"
             }
           ]
         }
       ]
     },
     "streamSettings": {
-      "network": "grpc",
+      "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "020684g.us3.h1clayd.click",
-        "publicKey": "CgkhG28lA0ZMQcAXyPZKihXGGdQHCWnze0JBNnI193o",
-        "shortId": "49fc8f7b5d9f71ad",
-        "fingerprint": "firefox"
-      },
-      "grpcSettings": {
-        "serviceName": "7d66dffa43a4"
+        "serverName": "www.bing.com",
+        "publicKey": "Tp015Ga5LodBwKs4z7Wz4hTvqeh8-4q1EQPZqvZfWR0",
+        "shortId": "ad09494d431b2b92",
+        "fingerprint": "chrome"
       }
     }
   }
