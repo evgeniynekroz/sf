@@ -5,13 +5,12 @@
     "settings": {
       "vnext": [
         {
-          "address": "191.44.118.152",
+          "address": "45.90.99.161",
           "port": 443,
           "users": [
             {
-              "id": "8c0676ea-ac9f-4de5-9c6f-b0de31e38704",
-              "encryption": "none",
-              "flow": "xtls-rprx-vision"
+              "id": "e5827b6d-aa77-4ab8-a670-24193cfd1ec5",
+              "encryption": "none"
             }
           ]
         }
@@ -21,10 +20,10 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "node-de.webstealing.cc",
-        "publicKey": "9-1h5QIACA5yQlzJDGh5ag_n4cvNhH4n6Ca2y3HDBjc",
-        "shortId": "b07db271aacb7c23",
-        "fingerprint": "edge"
+        "serverName": "de-modx.nodexphere.net",
+        "publicKey": "mvftK1HPHzpwowTw8ElAwf-GEECYx38GCTq4ihhEmAY",
+        "shortId": "",
+        "fingerprint": "firefox"
       }
     }
   },
@@ -34,11 +33,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "45.88.176.232",
-          "port": 24475,
+          "address": "144.124.236.237",
+          "port": 443,
           "users": [
             {
-              "id": "f89f6a45-0ef5-463e-b0ce-10ceb7ba6044",
+              "id": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -50,9 +49,9 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "c81246t.nl5.h1clayd.lol",
-        "publicKey": "KiDVh-3eqWU2ar7yT32242Gqbv_0k4xhbaWzA3bv0Do",
-        "shortId": "d3ae50b6978da5d4",
+        "serverName": "nl1.nfnpx.online",
+        "publicKey": "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I",
+        "shortId": "76fcb5564b425e62",
         "fingerprint": "firefox"
       }
     }
@@ -120,11 +119,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "pol.appict.vip",
-          "port": 3443,
+          "address": "94.183.167.163",
+          "port": 443,
           "users": [
             {
-              "id": "6b9e1acd-643a-446a-be0b-a59f85d8e9dc",
+              "id": "568e8615-886e-48d4-b1cd-2e293eb14609",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -136,9 +135,9 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "pol.appict.vip",
-        "publicKey": "8vrfebXwswqYHW9h2ow520lF9zPiiIwItTYukK8UzmI",
-        "shortId": "79967aaf8d65ffbf",
+        "serverName": "pl-cdn.xhttp.dev",
+        "publicKey": "RHft3k9A1v9U-vt4m5NxZ7CR1tEZDx-IAXdpybHa4gE",
+        "shortId": "4640a2f00a8b7e07",
         "fingerprint": "firefox"
       }
     }
@@ -149,26 +148,28 @@
     "settings": {
       "vnext": [
         {
-          "address": "169.40.42.89",
+          "address": "191.44.114.204",
           "port": 443,
           "users": [
             {
-              "id": "d65cc14c-f53f-4fe2-b262-97856601319c",
-              "encryption": "none",
-              "flow": "xtls-rprx-vision"
+              "id": "7eade002-2405-43cd-8702-7c17e78ecbf7",
+              "encryption": "none"
             }
           ]
         }
       ]
     },
     "streamSettings": {
-      "network": "tcp",
+      "network": "grpc",
       "security": "reality",
       "realitySettings": {
-        "serverName": "yahoo.com",
-        "publicKey": "e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg",
-        "shortId": "c39cc7310a",
-        "fingerprint": "ios"
+        "serverName": "dl.google.com",
+        "publicKey": "FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4",
+        "shortId": "",
+        "fingerprint": "chrome"
+      },
+      "grpcSettings": {
+        "serviceName": "grpc"
       }
     }
   },
@@ -190,16 +191,16 @@
     }
   },
   {
-    "tag": "🇧🇾 ⚡️ Беларусь — Premium",
+    "tag": "🇬🇧 Великобритания — Premium",
     "protocol": "vless",
     "settings": {
       "vnext": [
         {
-          "address": "178.172.227.228",
-          "port": 10444,
+          "address": "196.198.111.212",
+          "port": 8443,
           "users": [
             {
-              "id": "b6e5dc56-836f-48c1-9163-b0b0b43b647d",
+              "id": "adef9c8a-7d40-45c6-86a5-83aa26990e25",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -209,41 +210,10 @@
     },
     "streamSettings": {
       "network": "tcp",
-      "security": "reality",
-      "realitySettings": {
-        "serverName": "ads.x5.ru",
-        "publicKey": "0oTkcqwLTUNLnSOP-VUWErmy6usAIg-biBE6ioZO-Vo",
-        "shortId": "8debcf36f1cc69ff",
-        "fingerprint": "chrome"
-      }
-    }
-  },
-  {
-    "tag": "🇬🇧 Великобритания — Premium",
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "83.147.18.3",
-          "port": 443,
-          "users": [
-            {
-              "id": "9f61cdf4-810d-4052-bbc7-2da0c8e20104",
-              "encryption": "none",
-              "flow": "xtls-rprx-vision"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "raw",
-      "security": "reality",
-      "realitySettings": {
-        "serverName": "www.cloudflare.com",
-        "publicKey": "3iVJAIGPx6JMlhlRmfpGrHkSmLpHJ4CPvBBH7KsFrFA",
-        "shortId": "fd8cf7e1173f0edb",
-        "fingerprint": "chrome"
+      "security": "tls",
+      "tlsSettings": {
+        "serverName": "6b128932-v4.cervantes.org.uk",
+        "fingerprint": "edge"
       }
     }
   },
@@ -253,11 +223,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "47.253.226.114",
+          "address": "67.209.184.133",
           "port": 443,
           "users": [
             {
-              "id": "055a1ce8-2a16-4a0d-a2c2-22826c9b2413",
+              "id": "96ebc166-565c-474f-9712-7990b55c368a",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -269,38 +239,9 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "www.cloudflare.com",
-        "publicKey": "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc",
-        "shortId": "",
-        "fingerprint": "chrome"
-      }
-    }
-  },
-  {
-    "tag": "🇰🇿 Казахстан — Premium",
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "5.180.27.134",
-          "port": 443,
-          "users": [
-            {
-              "id": "fa906181-5d9b-4ff6-8a81-e6148ce4ece7",
-              "encryption": "none",
-              "flow": "xtls-rprx-vision"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "security": "reality",
-      "realitySettings": {
-        "serverName": "kz.koteika3528.dev",
-        "publicKey": "qljbddkyGqBkkOnPdvgw4s6HX_iyEUB2qesNM1qiFg0",
-        "shortId": "36f3c7",
+        "serverName": "www.bing.com",
+        "publicKey": "Tp015Ga5LodBwKs4z7Wz4hTvqeh8-4q1EQPZqvZfWR0",
+        "shortId": "ad09494d431b2b92",
         "fingerprint": "chrome"
       }
     }
@@ -331,6 +272,35 @@
         "publicKey": "99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8",
         "shortId": "684c7531e599dec0",
         "fingerprint": "chrome"
+      }
+    }
+  },
+  {
+    "tag": "🇳🇴 Норвегия — Premium",
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "91.217.206.61",
+          "port": 443,
+          "users": [
+            {
+              "id": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
+              "encryption": "none",
+              "flow": "xtls-rprx-vision"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "reality",
+      "realitySettings": {
+        "serverName": "no2.starmy.store",
+        "publicKey": "dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM",
+        "shortId": "e956f10dc81ca4e0",
+        "fingerprint": "firefox"
       }
     }
   },
@@ -369,13 +339,12 @@
     "settings": {
       "vnext": [
         {
-          "address": "172.99.189.133",
-          "port": 52014,
+          "address": "51.77.217.70",
+          "port": 2053,
           "users": [
             {
-              "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-              "encryption": "none",
-              "flow": "xtls-rprx-vision"
+              "id": "d4ff3428-d624-4ce6-837a-713b14d3841d",
+              "encryption": "none"
             }
           ]
         }
@@ -385,39 +354,10 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "cloudflare.com",
-        "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-        "shortId": "d4b7e8c1a9f2b3e5",
+        "serverName": "www.cloudflare.com",
+        "publicKey": "ekzDelSQeyL_mkDLybS2AbFV4Iw5zA632HfEmAUnSHA",
+        "shortId": "a20cbc598110b179",
         "fingerprint": "chrome"
-      }
-    }
-  },
-  {
-    "tag": "🇷🇺 LTE #3 — Premium",
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "api.mediaroshcha.cc",
-          "port": 443,
-          "users": [
-            {
-              "id": "53bd4322-5b81-4e24-9e8a-1e85ce862ef8",
-              "encryption": "none",
-              "flow": "xtls-rprx-vision"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "security": "reality",
-      "realitySettings": {
-        "serverName": "api.mediaroshcha.cc",
-        "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-        "shortId": "a8",
-        "fingerprint": "firefox"
       }
     }
   },
@@ -427,11 +367,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "67.209.184.133",
+          "address": "47.253.226.114",
           "port": 443,
           "users": [
             {
-              "id": "96ebc166-565c-474f-9712-7990b55c368a",
+              "id": "055a1ce8-2a16-4a0d-a2c2-22826c9b2413",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -443,9 +383,9 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "www.bing.com",
-        "publicKey": "Tp015Ga5LodBwKs4z7Wz4hTvqeh8-4q1EQPZqvZfWR0",
-        "shortId": "ad09494d431b2b92",
+        "serverName": "www.cloudflare.com",
+        "publicKey": "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc",
+        "shortId": "",
         "fingerprint": "chrome"
       }
     }
