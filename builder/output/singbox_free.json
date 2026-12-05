@@ -25,134 +25,132 @@
     {
       "type": "vless",
       "tag": "🇩🇪 Германия — FREE",
-      "server": "45.90.99.161",
+      "server": "201.4.100.9",
       "server_port": 443,
-      "uuid": "e5827b6d-aa77-4ab8-a670-24193cfd1ec5",
+      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "de-modx.nodexphere.net",
+        "server_name": "betmenvpn.store",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "mvftK1HPHzpwowTw8ElAwf-GEECYx38GCTq4ihhEmAY",
-          "short_id": ""
+          "public_key": "D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA",
+          "short_id": "29ec2393169cc890"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇳🇱 Нидерланды — FREE",
-      "server": "144.124.236.237",
-      "server_port": 443,
-      "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
+      "server": "194.93.61.228",
+      "server_port": 2443,
+      "uuid": "9f0831c9-913f-42b4-aa6b-fe0cd728a152",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "nl1.nfnpx.online",
+        "server_name": "nl2.hys.braidx.tech",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I",
-          "short_id": "76fcb5564b425e62"
+          "public_key": "dGvuz-qWbuDIWpKLQWN_Q7fpY7yKmV-6pWGsEJDlsko",
+          "short_id": "e24a307fc0080d93"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇫🇮 Финляндия — FREE",
-      "server": "144.31.119.115",
-      "server_port": 4443,
-      "uuid": "a7c34591-cc3c-49fb-a270-6f4ef8e12de3",
+      "server": "193.233.199.233",
+      "server_port": 8443,
+      "uuid": "aefad5ba-0f2f-4ff9-bbb6-33c3c954efce",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "bobaibiba.site",
+        "server_name": "gateway.icloud.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg",
-          "short_id": "b6e0c5d0f2d5f45d"
+          "public_key": "G-gvvhMGDyYjowI5r23AuPbWe4INjqIAIZCFN5lCI2M",
+          "short_id": "5f72ca3cb6ccd3f7"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇵🇱 Польша — FREE",
-      "server": "94.183.167.163",
+      "server": "201.8.64.248",
       "server_port": 443,
-      "uuid": "568e8615-886e-48d4-b1cd-2e293eb14609",
+      "uuid": "fa68695f-0b9a-444b-9c7a-654cdc44203d",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "pl-cdn.xhttp.dev",
+        "server_name": "d6ae3ft.pl4.nodegate.club",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "RHft3k9A1v9U-vt4m5NxZ7CR1tEZDx-IAXdpybHa4gE",
-          "short_id": "4640a2f00a8b7e07"
+          "public_key": "Q5IWzeQE1M2PctmDG25MT_De3eMjeSryfUQR4mtsgw0",
+          "short_id": "187fa174c9540a27"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇸🇪 Швеция — FREE",
-      "server": "191.44.114.204",
-      "server_port": 443,
-      "uuid": "7eade002-2405-43cd-8702-7c17e78ecbf7",
+      "server": "138.199.55.246",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "dl.google.com",
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 Россия LTE — FREE",
+      "server": "212.233.90.78",
+      "server_port": 443,
+      "uuid": "9548ef84-b54d-41dc-b17c-9da21d52ba82",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "birch-ledger.justext.space",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "FiuQgYIDbCD-XwIkJSRNRmzUAlxx2rhfeYgTQlE9mX4",
-          "short_id": ""
+          "public_key": "FwPphm8xGAKY6u74WDRVrcVye3A7GdLDfJoNSDWFsFQ",
+          "short_id": "2c6df23e"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
       }
     },
     {
       "type": "vless",
       "tag": "🇺🇸 Резерв #1 — FREE",
-      "server": "67.209.184.133",
-      "server_port": 443,
-      "uuid": "96ebc166-565c-474f-9712-7990b55c368a",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.bing.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "Tp015Ga5LodBwKs4z7Wz4hTvqeh8-4q1EQPZqvZfWR0",
-          "short_id": "ad09494d431b2b92"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇸 Резерв #2 — FREE",
       "server": "47.253.226.114",
       "server_port": 443,
       "uuid": "055a1ce8-2a16-4a0d-a2c2-22826c9b2413",
@@ -168,6 +166,27 @@
           "enabled": true,
           "public_key": "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc",
           "short_id": ""
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 Резерв #2 — FREE",
+      "server": "185.95.231.156",
+      "server_port": 443,
+      "uuid": "1f8cf47a-b66a-4916-979f-26edfcf44eea",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To",
+          "short_id": "a3a578ab"
         }
       }
     },
@@ -188,6 +207,7 @@
         "🇫🇮 Финляндия — FREE",
         "🇵🇱 Польша — FREE",
         "🇸🇪 Швеция — FREE",
+        "🇷🇺 Россия LTE — FREE",
         "🇺🇸 Резерв #1 — FREE",
         "🇺🇸 Резерв #2 — FREE"
       ],
@@ -205,6 +225,7 @@
         "🇫🇮 Финляндия — FREE",
         "🇵🇱 Польша — FREE",
         "🇸🇪 Швеция — FREE",
+        "🇷🇺 Россия LTE — FREE",
         "🇺🇸 Резерв #1 — FREE",
         "🇺🇸 Резерв #2 — FREE",
         "direct"
