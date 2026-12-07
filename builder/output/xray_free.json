@@ -63,7 +63,7 @@
     "settings": {
       "vnext": [
         {
-          "address": "196.196.204.164",
+          "address": "196.196.204.138",
           "port": 25353,
           "users": [
             {
@@ -87,45 +87,16 @@
     }
   },
   {
-    "tag": "🇵🇱 Польша — FREE",
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "201.8.64.248",
-          "port": 443,
-          "users": [
-            {
-              "id": "fa68695f-0b9a-444b-9c7a-654cdc44203d",
-              "encryption": "none",
-              "flow": "xtls-rprx-vision"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "security": "reality",
-      "realitySettings": {
-        "serverName": "d6ae3ft.pl4.nodegate.club",
-        "publicKey": "Q5IWzeQE1M2PctmDG25MT_De3eMjeSryfUQR4mtsgw0",
-        "shortId": "187fa174c9540a27",
-        "fingerprint": "firefox"
-      }
-    }
-  },
-  {
     "tag": "🇸🇪 Швеция — FREE",
     "protocol": "vless",
     "settings": {
       "vnext": [
         {
-          "address": "62.93.166.168",
-          "port": 52014,
+          "address": "187.54.13.34",
+          "port": 443,
           "users": [
             {
-              "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+              "id": "60fd22ae-bae4-4813-9232-398b22652bd8",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -137,9 +108,67 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "cloudflare.com",
-        "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-        "shortId": "d4b7e8c1a9f2b3e5",
+        "serverName": "se01.static-s3.org",
+        "publicKey": "Ah92GPz7DePQhzVy1wMpB2i7I-ONOHmFI8tmgs9Bvzw",
+        "shortId": "4ed692757445e6ab",
+        "fingerprint": "firefox"
+      }
+    }
+  },
+  {
+    "tag": "🇦🇹 Австрия — FREE",
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "109.120.188.1",
+          "port": 443,
+          "users": [
+            {
+              "id": "a7970b8b-800b-45b6-8533-0ba6c37bd18b",
+              "encryption": "none",
+              "flow": "xtls-rprx-vision"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "reality",
+      "realitySettings": {
+        "serverName": "at.staticedge.cloud",
+        "publicKey": "JM8Yc80VaRtp7xBiNEsaJJeG4R_rR0o2SE6fHt36sW4",
+        "shortId": "3019a6f3ed332ef1",
+        "fingerprint": "firefox"
+      }
+    }
+  },
+  {
+    "tag": "🇷🇺 Россия LTE — FREE",
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "37.252.23.227",
+          "port": 25566,
+          "users": [
+            {
+              "id": "bebe1aaa-edf0-4d6d-a067-7f9c041f3606",
+              "encryption": "none",
+              "flow": "xtls-rprx-vision"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "reality",
+      "realitySettings": {
+        "serverName": "kookas.fi",
+        "publicKey": "qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA",
+        "shortId": "43dcff53849b81e6",
         "fingerprint": "firefox"
       }
     }
