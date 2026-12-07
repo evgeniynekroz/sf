@@ -46,42 +46,42 @@
     {
       "type": "vless",
       "tag": "🇳🇱 Нидерланды — FREE",
-      "server": "194.93.61.228",
-      "server_port": 2443,
-      "uuid": "9f0831c9-913f-42b4-aa6b-fe0cd728a152",
+      "server": "216.57.105.110",
+      "server_port": 443,
+      "uuid": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "nl2.hys.braidx.tech",
+        "server_name": "nl2.nfnpx.online",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "dGvuz-qWbuDIWpKLQWN_Q7fpY7yKmV-6pWGsEJDlsko",
-          "short_id": "e24a307fc0080d93"
+          "public_key": "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I",
+          "short_id": "76fcb5564b425e62"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇫🇮 Финляндия — FREE",
-      "server": "193.233.199.233",
-      "server_port": 8443,
-      "uuid": "aefad5ba-0f2f-4ff9-bbb6-33c3c954efce",
+      "server": "196.196.204.164",
+      "server_port": 25353,
+      "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "gateway.icloud.com",
+        "server_name": "storage-finland.peregrine-sub.net",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "G-gvvhMGDyYjowI5r23AuPbWe4INjqIAIZCFN5lCI2M",
-          "short_id": "5f72ca3cb6ccd3f7"
+          "public_key": "lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY",
+          "short_id": "664b92f5168dd1b4"
         }
       }
     },
@@ -109,7 +109,7 @@
     {
       "type": "vless",
       "tag": "🇸🇪 Швеция — FREE",
-      "server": "62.93.166.155",
+      "server": "62.93.166.168",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -118,13 +118,25 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
           "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
           "short_id": "d4b7e8c1a9f2b3e5"
         }
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇷🇺 Россия LTE — FREE",
+      "server": "45.144.176.9",
+      "server_port": 4443,
+      "password": "wPMiqgUJ4n",
+      "tls": {
+        "enabled": true,
+        "server_name": "45.144.176.9",
+        "insecure": false
       }
     },
     {
@@ -150,10 +162,10 @@
     },
     {
       "type": "vless",
-      "tag": "🇯🇵 Резерв #2 — FREE",
-      "server": "158.101.151.157",
+      "tag": "🇺🇸 Резерв #2 — FREE",
+      "server": "209.50.50.174",
       "server_port": 443,
-      "uuid": "66171cbe-0b4b-4b24-99f6-d5a822f4dc9a",
+      "uuid": "41b8b7e5-17bc-496e-a725-125545bb2c57",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
@@ -164,8 +176,8 @@
         },
         "reality": {
           "enabled": true,
-          "public_key": "99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8",
-          "short_id": "684c7531e599dec0"
+          "public_key": "SetkHCEuwTCJLii9zJ4K_wz2Oe8ut4au8Czm5y_xt18",
+          "short_id": "12"
         }
       }
     },
@@ -186,8 +198,9 @@
         "🇫🇮 Финляндия — FREE",
         "🇵🇱 Польша — FREE",
         "🇸🇪 Швеция — FREE",
+        "🇷🇺 Россия LTE — FREE",
         "🇺🇸 Резерв #1 — FREE",
-        "🇯🇵 Резерв #2 — FREE"
+        "🇺🇸 Резерв #2 — FREE"
       ],
       "url": "http://cp.cloudflare.com/generate_204",
       "interval": "300s",
@@ -203,8 +216,9 @@
         "🇫🇮 Финляндия — FREE",
         "🇵🇱 Польша — FREE",
         "🇸🇪 Швеция — FREE",
+        "🇷🇺 Россия LTE — FREE",
         "🇺🇸 Резерв #1 — FREE",
-        "🇯🇵 Резерв #2 — FREE",
+        "🇺🇸 Резерв #2 — FREE",
         "direct"
       ],
       "default": "⚡️ Авто-выбор (Лучший пинг)"

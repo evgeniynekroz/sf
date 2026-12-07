@@ -34,11 +34,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "194.93.61.228",
-          "port": 2443,
+          "address": "216.57.105.110",
+          "port": 443,
           "users": [
             {
-              "id": "9f0831c9-913f-42b4-aa6b-fe0cd728a152",
+              "id": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -50,9 +50,9 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "nl2.hys.braidx.tech",
-        "publicKey": "dGvuz-qWbuDIWpKLQWN_Q7fpY7yKmV-6pWGsEJDlsko",
-        "shortId": "e24a307fc0080d93",
+        "serverName": "nl2.nfnpx.online",
+        "publicKey": "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I",
+        "shortId": "76fcb5564b425e62",
         "fingerprint": "firefox"
       }
     }
@@ -63,11 +63,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "193.233.199.233",
-          "port": 8443,
+          "address": "196.196.204.164",
+          "port": 25353,
           "users": [
             {
-              "id": "aefad5ba-0f2f-4ff9-bbb6-33c3c954efce",
+              "id": "53a44f0c-a480-4042-802c-92e796ed77c9",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -79,10 +79,10 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "gateway.icloud.com",
-        "publicKey": "G-gvvhMGDyYjowI5r23AuPbWe4INjqIAIZCFN5lCI2M",
-        "shortId": "5f72ca3cb6ccd3f7",
-        "fingerprint": "chrome"
+        "serverName": "storage-finland.peregrine-sub.net",
+        "publicKey": "lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY",
+        "shortId": "664b92f5168dd1b4",
+        "fingerprint": "firefox"
       }
     }
   },
@@ -121,7 +121,7 @@
     "settings": {
       "vnext": [
         {
-          "address": "62.93.166.155",
+          "address": "62.93.166.168",
           "port": 52014,
           "users": [
             {
@@ -140,7 +140,7 @@
         "serverName": "cloudflare.com",
         "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
         "shortId": "d4b7e8c1a9f2b3e5",
-        "fingerprint": "random"
+        "fingerprint": "firefox"
       }
     }
   },
@@ -174,16 +174,16 @@
     }
   },
   {
-    "tag": "🇯🇵 Резерв #2 — FREE",
+    "tag": "🇺🇸 Резерв #2 — FREE",
     "protocol": "vless",
     "settings": {
       "vnext": [
         {
-          "address": "158.101.151.157",
+          "address": "209.50.50.174",
           "port": 443,
           "users": [
             {
-              "id": "66171cbe-0b4b-4b24-99f6-d5a822f4dc9a",
+              "id": "41b8b7e5-17bc-496e-a725-125545bb2c57",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -192,12 +192,12 @@
       ]
     },
     "streamSettings": {
-      "network": "raw",
+      "network": "tcp",
       "security": "reality",
       "realitySettings": {
         "serverName": "www.microsoft.com",
-        "publicKey": "99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8",
-        "shortId": "684c7531e599dec0",
+        "publicKey": "SetkHCEuwTCJLii9zJ4K_wz2Oe8ut4au8Czm5y_xt18",
+        "shortId": "12",
         "fingerprint": "chrome"
       }
     }
