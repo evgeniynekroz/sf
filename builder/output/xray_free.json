@@ -5,26 +5,28 @@
     "settings": {
       "vnext": [
         {
-          "address": "201.4.100.9",
+          "address": "c624e4g.de22.hopnode.icu",
           "port": 443,
           "users": [
             {
-              "id": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
-              "encryption": "none",
-              "flow": "xtls-rprx-vision"
+              "id": "55bd4521-3f45-4749-9855-6f37d0140984",
+              "encryption": "none"
             }
           ]
         }
       ]
     },
     "streamSettings": {
-      "network": "raw",
+      "network": "grpc",
       "security": "reality",
       "realitySettings": {
-        "serverName": "betmenvpn.store",
-        "publicKey": "D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA",
-        "shortId": "29ec2393169cc890",
+        "serverName": "c624e4g.de22.hopnode.icu",
+        "publicKey": "qZIL43kCkh-WichXervj5xEtf9lvA6b3h_QnEajANAg",
+        "shortId": "c65dcdc7948e0259",
         "fingerprint": "firefox"
+      },
+      "grpcSettings": {
+        "serviceName": "475640fa45ba"
       }
     }
   },
@@ -34,11 +36,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "135.126.12.63",
+          "address": "178.130.46.232",
           "port": 443,
           "users": [
             {
-              "id": "ef425596-cebf-4b9a-a717-e8723a9af17c",
+              "id": "f7b5d933-d966-46f2-bf16-7824eeb41dfc",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -50,10 +52,10 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "nl11.haar.lol",
-        "publicKey": "RKk0ZI_HLCIcKazpSNmHMj8ZSAS9zMbkJyEEOSgGFDs",
-        "shortId": "06160f2c28b98314",
-        "fingerprint": "qq"
+        "serverName": "nl01.oasisv.su",
+        "publicKey": "mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs",
+        "shortId": "e632bdae512b4ccc",
+        "fingerprint": "firefox"
       }
     }
   },
@@ -92,11 +94,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "144.31.4.91",
-          "port": 443,
+          "address": "82.40.62.137",
+          "port": 8443,
           "users": [
             {
-              "id": "4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11",
+              "id": "d7111544-b755-5ee9-9e1e-97faf99bc6a0",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -108,10 +110,10 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "pl2.nfnpx.online",
-        "publicKey": "LsesLwq7kI3X91a5oygEXLOyWQwEDSSHltrCppMWCH4",
-        "shortId": "c47eebaddf019503",
-        "fingerprint": "chrome"
+        "serverName": "pl.illusion-vpn.ru",
+        "publicKey": "CrczD7yTgleZrusuQSxwWtW9UB6xdwLbz-36XUsIf3A",
+        "shortId": "52c92aac1925af3b",
+        "fingerprint": "firefox"
       }
     }
   },
@@ -121,11 +123,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "84.32.154.98",
-          "port": 443,
+          "address": "62.93.166.155",
+          "port": 52014,
           "users": [
             {
-              "id": "ab22d4c0-89b4-4bbe-9684-144ee00e9fb8",
+              "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -137,9 +139,9 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "nordway.superbuba.top",
-        "publicKey": "aqhW-AAQ4dYuBAb-gldLxd5s-8inorx4yWc1qVU061Q",
-        "shortId": "4fa44664f6a566d3",
+        "serverName": "cloudflare.com",
+        "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+        "shortId": "d4b7e8c1a9f2b3e5",
         "fingerprint": "firefox"
       }
     }
@@ -150,11 +152,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "185.95.231.156",
+          "address": "38.145.220.193",
           "port": 443,
           "users": [
             {
-              "id": "1f8cf47a-b66a-4916-979f-26edfcf44eea",
+              "id": "07a4351f-f5c8-4739-b70a-f76c08c9c9a0",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -166,9 +168,9 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "www.apple.com",
-        "publicKey": "8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To",
-        "shortId": "a3a578ab",
+        "serverName": "www.cloudflare.com",
+        "publicKey": "vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY",
+        "shortId": "446efed1ff571486",
         "fingerprint": "chrome"
       }
     }
@@ -179,11 +181,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "209.50.50.174",
-          "port": 443,
+          "address": "148.135.86.162",
+          "port": 10000,
           "users": [
             {
-              "id": "41b8b7e5-17bc-496e-a725-125545bb2c57",
+              "id": "327b1113-049e-4256-8d72-8815643dbb65",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -195,9 +197,9 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "www.microsoft.com",
-        "publicKey": "SetkHCEuwTCJLii9zJ4K_wz2Oe8ut4au8Czm5y_xt18",
-        "shortId": "12",
+        "serverName": "addons.mozilla.org",
+        "publicKey": "DCbnS4mIPc1W2-wI0MGHhykwzf2nVuZvBadErSE6MxU",
+        "shortId": "a1b2c3d4",
         "fingerprint": "chrome"
       }
     }
