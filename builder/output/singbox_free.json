@@ -46,21 +46,21 @@
     {
       "type": "vless",
       "tag": "🇳🇱 Нидерланды — FREE",
-      "server": "193.233.127.196",
-      "server_port": 8445,
-      "uuid": "f7b5d933-d966-46f2-bf16-7824eeb41dfc",
+      "server": "92.119.164.64",
+      "server_port": 443,
+      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "nl03.oasisv.su",
+        "server_name": "cdn13-nl.msemse.ru",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs",
-          "short_id": "e632bdae512b4ccc"
+          "public_key": "JSMr3aI3b7m9IuzHnsVIJDnW3NfLOajfCx5ja3a6ol0",
+          "short_id": "ff6c17de4a9b8dd9"
         }
       }
     },
@@ -88,81 +88,60 @@
     {
       "type": "vless",
       "tag": "🇵🇱 Польша — FREE",
-      "server": "77.83.198.35",
-      "server_port": 443,
-      "uuid": "69c4d58e-b232-4668-97d7-b43d96b739fb",
+      "server": "82.40.62.137",
+      "server_port": 8443,
+      "uuid": "d7111544-b755-5ee9-9e1e-97faf99bc6a0",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "6a64d6t.pl5.hopnode.icu",
+        "server_name": "pl.illusion-vpn.ru",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA",
-          "short_id": "ade1cf236f098397"
+          "public_key": "CrczD7yTgleZrusuQSxwWtW9UB6xdwLbz-36XUsIf3A",
+          "short_id": "52c92aac1925af3b"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇸🇪 Швеция — FREE",
-      "server": "136.148.213.56",
-      "server_port": 443,
-      "uuid": "aa6585db-b3fc-471b-9bff-3edbf7d24151",
+      "server": "138.199.55.246",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "e9cc2et.se-p1.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8",
-          "short_id": "a712c20c9ae9fc24"
-        }
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇷🇺 Россия LTE — FREE",
-      "server": "91.211.27.231",
-      "server_port": 42848,
-      "password": "04920673-035c-410d-94e4-5b1469d3fb6f",
-      "tls": {
-        "enabled": true,
-        "server_name": "171.22.183.158",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇸 Резерв #1 — FREE",
-      "server": "47.253.226.114",
-      "server_port": 443,
-      "uuid": "055a1ce8-2a16-4a0d-a2c2-22826c9b2413",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc",
-          "short_id": ""
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
         }
       }
     },
     {
+      "type": "hysteria2",
+      "tag": "🇷🇺 Россия LTE — FREE",
+      "server": "img.chesslore.wiki",
+      "server_port": 443,
+      "password": "106a7dd1-8701-4016-82fb-eb75226390ff",
+      "tls": {
+        "enabled": true,
+        "server_name": "img.chesslore.wiki",
+        "insecure": false
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇺🇸 Резерв #2 — FREE",
+      "tag": "🇺🇸 Резерв #1 — FREE",
       "server": "159.89.87.21",
       "server_port": 28190,
       "uuid": "14c80e0e-f7ce-4991-94fc-99a1db4a9b1e",
@@ -178,6 +157,27 @@
           "enabled": true,
           "public_key": "ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno",
           "short_id": ""
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 Резерв #2 — FREE",
+      "server": "38.145.220.193",
+      "server_port": 443,
+      "uuid": "07a4351f-f5c8-4739-b70a-f76c08c9c9a0",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY",
+          "short_id": "446efed1ff571486"
         }
       }
     },

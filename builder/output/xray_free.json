@@ -34,11 +34,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "193.233.127.196",
-          "port": 8445,
+          "address": "92.119.164.64",
+          "port": 443,
           "users": [
             {
-              "id": "f7b5d933-d966-46f2-bf16-7824eeb41dfc",
+              "id": "06285b43-b428-4512-9e49-715154406d4a",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -50,9 +50,9 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "nl03.oasisv.su",
-        "publicKey": "mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs",
-        "shortId": "e632bdae512b4ccc",
+        "serverName": "cdn13-nl.msemse.ru",
+        "publicKey": "JSMr3aI3b7m9IuzHnsVIJDnW3NfLOajfCx5ja3a6ol0",
+        "shortId": "ff6c17de4a9b8dd9",
         "fingerprint": "firefox"
       }
     }
@@ -92,11 +92,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "77.83.198.35",
-          "port": 443,
+          "address": "82.40.62.137",
+          "port": 8443,
           "users": [
             {
-              "id": "69c4d58e-b232-4668-97d7-b43d96b739fb",
+              "id": "d7111544-b755-5ee9-9e1e-97faf99bc6a0",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -108,9 +108,9 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "6a64d6t.pl5.hopnode.icu",
-        "publicKey": "zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA",
-        "shortId": "ade1cf236f098397",
+        "serverName": "pl.illusion-vpn.ru",
+        "publicKey": "CrczD7yTgleZrusuQSxwWtW9UB6xdwLbz-36XUsIf3A",
+        "shortId": "52c92aac1925af3b",
         "fingerprint": "firefox"
       }
     }
@@ -121,11 +121,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "136.148.213.56",
-          "port": 443,
+          "address": "138.199.55.246",
+          "port": 52014,
           "users": [
             {
-              "id": "aa6585db-b3fc-471b-9bff-3edbf7d24151",
+              "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -137,44 +137,15 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "e9cc2et.se-p1.hopnode.icu",
-        "publicKey": "UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8",
-        "shortId": "a712c20c9ae9fc24",
-        "fingerprint": "firefox"
-      }
-    }
-  },
-  {
-    "tag": "🇺🇸 Резерв #1 — FREE",
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "47.253.226.114",
-          "port": 443,
-          "users": [
-            {
-              "id": "055a1ce8-2a16-4a0d-a2c2-22826c9b2413",
-              "encryption": "none",
-              "flow": "xtls-rprx-vision"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "security": "reality",
-      "realitySettings": {
-        "serverName": "www.cloudflare.com",
-        "publicKey": "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc",
-        "shortId": "",
+        "serverName": "cloudflare.com",
+        "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+        "shortId": "d4b7e8c1a9f2b3e5",
         "fingerprint": "chrome"
       }
     }
   },
   {
-    "tag": "🇺🇸 Резерв #2 — FREE",
+    "tag": "🇺🇸 Резерв #1 — FREE",
     "protocol": "vless",
     "settings": {
       "vnext": [
@@ -198,6 +169,35 @@
         "serverName": "aws.amazon.com",
         "publicKey": "ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno",
         "shortId": "",
+        "fingerprint": "chrome"
+      }
+    }
+  },
+  {
+    "tag": "🇺🇸 Резерв #2 — FREE",
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "38.145.220.193",
+          "port": 443,
+          "users": [
+            {
+              "id": "07a4351f-f5c8-4739-b70a-f76c08c9c9a0",
+              "encryption": "none",
+              "flow": "xtls-rprx-vision"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "reality",
+      "realitySettings": {
+        "serverName": "www.cloudflare.com",
+        "publicKey": "vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY",
+        "shortId": "446efed1ff571486",
         "fingerprint": "chrome"
       }
     }
