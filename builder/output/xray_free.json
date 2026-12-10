@@ -5,11 +5,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "177.1.187.187",
-          "port": 443,
+          "address": "151.244.72.56",
+          "port": 8443,
           "users": [
             {
-              "id": "5cc1ab60-c507-4dc8-ab31-83b5c2ee5a92",
+              "id": "88896e1e-f57f-4756-8b8c-03c957c52638",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -21,9 +21,9 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "mcde.67resserv67.info",
-        "publicKey": "4hvjCaGIMlFeWxMYoAWTNHQOaZkGvGQREOjB3Unn7iE",
-        "shortId": "29455a3a790acbd0",
+        "serverName": "n-eu-kdcs.cedarloopsync.com",
+        "publicKey": "-pP_Mp8kCBEGi61JzGMBpoibEHT8DM2OdYfduztguRc",
+        "shortId": "05f38d9594e5b99b",
         "fingerprint": "firefox"
       }
     }
@@ -63,11 +63,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "196.196.204.138",
-          "port": 25353,
+          "address": "144.31.129.48",
+          "port": 443,
           "users": [
             {
-              "id": "53a44f0c-a480-4042-802c-92e796ed77c9",
+              "id": "991a2857-4944-42d7-b5da-cd62e102efee",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -79,10 +79,10 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "storage-finland.peregrine-sub.net",
-        "publicKey": "lH7B4gcnVi_gqxrFNDu35miNZ39Q67RppTnHnHJfgUY",
-        "shortId": "664b92f5168dd1b4",
-        "fingerprint": "chrome"
+        "serverName": "fi1.s812331.shop",
+        "publicKey": "Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE",
+        "shortId": "e5853a24e1dcb789",
+        "fingerprint": "firefox"
       }
     }
   },
@@ -92,11 +92,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "82.40.62.137",
-          "port": 8443,
+          "address": "103.17.203.156",
+          "port": 443,
           "users": [
             {
-              "id": "d7111544-b755-5ee9-9e1e-97faf99bc6a0",
+              "id": "696a23e6-12b3-43e6-bdfe-e5c0a9d21242",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -105,12 +105,12 @@
       ]
     },
     "streamSettings": {
-      "network": "tcp",
+      "network": "raw",
       "security": "reality",
       "realitySettings": {
-        "serverName": "pl.illusion-vpn.ru",
-        "publicKey": "CrczD7yTgleZrusuQSxwWtW9UB6xdwLbz-36XUsIf3A",
-        "shortId": "52c92aac1925af3b",
+        "serverName": "pl01.stillgrid.net",
+        "publicKey": "qTqup8CcM30uUD6WZItyftJnC_BF7R8HGGTjlWRXHSo",
+        "shortId": "54e6b22bb76580ce",
         "fingerprint": "firefox"
       }
     }
@@ -150,35 +150,6 @@
     "settings": {
       "vnext": [
         {
-          "address": "159.89.87.21",
-          "port": 28190,
-          "users": [
-            {
-              "id": "14c80e0e-f7ce-4991-94fc-99a1db4a9b1e",
-              "encryption": "none",
-              "flow": "xtls-rprx-vision"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "security": "reality",
-      "realitySettings": {
-        "serverName": "aws.amazon.com",
-        "publicKey": "ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno",
-        "shortId": "",
-        "fingerprint": "chrome"
-      }
-    }
-  },
-  {
-    "tag": "🇺🇸 Резерв #2 — FREE",
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
           "address": "38.145.220.193",
           "port": 443,
           "users": [
@@ -199,6 +170,35 @@
         "publicKey": "vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY",
         "shortId": "446efed1ff571486",
         "fingerprint": "chrome"
+      }
+    }
+  },
+  {
+    "tag": "🇺🇸 Резерв #2 — FREE",
+    "protocol": "vless",
+    "settings": {
+      "vnext": [
+        {
+          "address": "91.193.19.164",
+          "port": 44444,
+          "users": [
+            {
+              "id": "696a23e6-12b3-43e6-bdfe-e5c0a9d21242",
+              "encryption": "none",
+              "flow": "xtls-rprx-vision"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "reality",
+      "realitySettings": {
+        "serverName": "us01.stillgrid.net",
+        "publicKey": "2vftF-6DBvA_YW5FwiSTWamAvZWwNNFmNHCNoQGYxCE",
+        "shortId": "54e6b22bb76580ce",
+        "fingerprint": "firefox"
       }
     }
   }
