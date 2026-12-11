@@ -5,11 +5,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "201.4.100.9",
-          "port": 443,
+          "address": "152.53.182.222",
+          "port": 8443,
           "users": [
             {
-              "id": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
+              "id": "9e42c913-9d18-46ba-8017-93bcd6fce6c2",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -18,12 +18,12 @@
       ]
     },
     "streamSettings": {
-      "network": "raw",
+      "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "betmenvpn.store",
-        "publicKey": "D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA",
-        "shortId": "29ec2393169cc890",
+        "serverName": "www.github.com",
+        "publicKey": "KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU",
+        "shortId": "10e6b484e4ec",
         "fingerprint": "firefox"
       }
     }
@@ -34,12 +34,13 @@
     "settings": {
       "vnext": [
         {
-          "address": "76574ct.nl8.h1clayd.click",
-          "port": 443,
+          "address": "84.75.64.117",
+          "port": 25360,
           "users": [
             {
-              "id": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
-              "encryption": "none"
+              "id": "53a44f0c-a480-4042-802c-92e796ed77c9",
+              "encryption": "none",
+              "flow": "xtls-rprx-vision"
             }
           ]
         }
@@ -49,10 +50,10 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "76574ct.nl8.h1clayd.click",
-        "publicKey": "9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc",
-        "shortId": "2ca59bdc5121f921",
-        "fingerprint": "safari"
+        "serverName": "bd09cbr.nl10.hopnode.icu",
+        "publicKey": "pOneLCbZEMoNbjX2nPkckxRb0xRCH2IbFB7VW3iOc1k",
+        "shortId": "4a32765e4de4cfc9",
+        "fingerprint": "firefox"
       }
     }
   },
@@ -91,12 +92,13 @@
     "settings": {
       "vnext": [
         {
-          "address": "619d4dt.pl12.safetunn.shop",
-          "port": 443,
+          "address": "82.40.62.137",
+          "port": 8443,
           "users": [
             {
-              "id": "ae727302-8491-4887-b1c5-559cf7e348bf",
-              "encryption": "none"
+              "id": "d7111544-b755-5ee9-9e1e-97faf99bc6a0",
+              "encryption": "none",
+              "flow": "xtls-rprx-vision"
             }
           ]
         }
@@ -106,9 +108,9 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "619d4dt.pl12.safetunn.shop",
-        "publicKey": "CXF1K5dmtTlM-8FlEmfwBf8dPAI2LeLiNVSEVbYWID8",
-        "shortId": "3931b14844ada3ca",
+        "serverName": "pl.illusion-vpn.ru",
+        "publicKey": "CrczD7yTgleZrusuQSxwWtW9UB6xdwLbz-36XUsIf3A",
+        "shortId": "52c92aac1925af3b",
         "fingerprint": "firefox"
       }
     }

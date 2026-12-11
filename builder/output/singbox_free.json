@@ -25,41 +25,42 @@
     {
       "type": "vless",
       "tag": "🇩🇪 Германия — FREE",
-      "server": "201.4.100.9",
-      "server_port": 443,
-      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
+      "server": "152.53.182.222",
+      "server_port": 8443,
+      "uuid": "9e42c913-9d18-46ba-8017-93bcd6fce6c2",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "betmenvpn.store",
+        "server_name": "www.github.com",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA",
-          "short_id": "29ec2393169cc890"
+          "public_key": "KUQhgWGcF7u_dkKk4O4gULb6yydXNfooDq13yiTtbFU",
+          "short_id": "10e6b484e4ec"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇳🇱 Нидерланды — FREE",
-      "server": "76574ct.nl8.h1clayd.click",
-      "server_port": 443,
-      "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
+      "server": "84.75.64.117",
+      "server_port": 25360,
+      "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "76574ct.nl8.h1clayd.click",
+        "server_name": "bd09cbr.nl10.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "safari"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc",
-          "short_id": "2ca59bdc5121f921"
+          "public_key": "pOneLCbZEMoNbjX2nPkckxRb0xRCH2IbFB7VW3iOc1k",
+          "short_id": "4a32765e4de4cfc9"
         }
       }
     },
@@ -87,20 +88,21 @@
     {
       "type": "vless",
       "tag": "🇵🇱 Польша — FREE",
-      "server": "619d4dt.pl12.safetunn.shop",
-      "server_port": 443,
-      "uuid": "ae727302-8491-4887-b1c5-559cf7e348bf",
+      "server": "82.40.62.137",
+      "server_port": 8443,
+      "uuid": "d7111544-b755-5ee9-9e1e-97faf99bc6a0",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "619d4dt.pl12.safetunn.shop",
+        "server_name": "pl.illusion-vpn.ru",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "CXF1K5dmtTlM-8FlEmfwBf8dPAI2LeLiNVSEVbYWID8",
-          "short_id": "3931b14844ada3ca"
+          "public_key": "CrczD7yTgleZrusuQSxwWtW9UB6xdwLbz-36XUsIf3A",
+          "short_id": "52c92aac1925af3b"
         }
       }
     },
@@ -128,12 +130,12 @@
     {
       "type": "hysteria2",
       "tag": "🇷🇺 Россия LTE — FREE",
-      "server": "91.211.27.231",
-      "server_port": 42848,
-      "password": "04920673-035c-410d-94e4-5b1469d3fb6f",
+      "server": "189.74.114.167",
+      "server_port": 54183,
+      "password": "842a03da-7419-4074-811b-af7949543b86",
       "tls": {
         "enabled": true,
-        "server_name": "171.22.183.158",
+        "server_name": "api.siltmeadow.top",
         "insecure": false
       }
     },
