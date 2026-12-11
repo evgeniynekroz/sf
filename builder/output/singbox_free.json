@@ -25,42 +25,41 @@
     {
       "type": "vless",
       "tag": "🇩🇪 Германия — FREE",
-      "server": "151.244.72.56",
-      "server_port": 8443,
-      "uuid": "88896e1e-f57f-4756-8b8c-03c957c52638",
+      "server": "201.4.100.9",
+      "server_port": 443,
+      "uuid": "cc84e386-b814-4cc8-bef1-a0732da9a6b3",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "n-eu-kdcs.cedarloopsync.com",
+        "server_name": "betmenvpn.store",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "-pP_Mp8kCBEGi61JzGMBpoibEHT8DM2OdYfduztguRc",
-          "short_id": "05f38d9594e5b99b"
+          "public_key": "D2vgGR7KojsxONEWfX5P-zLnM_wNuYx0eeI5s3wjcHA",
+          "short_id": "29ec2393169cc890"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇳🇱 Нидерланды — FREE",
-      "server": "92.119.164.64",
+      "server": "76574ct.nl8.h1clayd.click",
       "server_port": 443,
-      "uuid": "06285b43-b428-4512-9e49-715154406d4a",
-      "flow": "xtls-rprx-vision",
+      "uuid": "cda0862a-0f87-4be9-8ed8-1d0c9e382839",
       "tls": {
         "enabled": true,
-        "server_name": "cdn13-nl.msemse.ru",
+        "server_name": "76574ct.nl8.h1clayd.click",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "safari"
         },
         "reality": {
           "enabled": true,
-          "public_key": "JSMr3aI3b7m9IuzHnsVIJDnW3NfLOajfCx5ja3a6ol0",
-          "short_id": "ff6c17de4a9b8dd9"
+          "public_key": "9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc",
+          "short_id": "2ca59bdc5121f921"
         }
       }
     },
@@ -88,28 +87,27 @@
     {
       "type": "vless",
       "tag": "🇵🇱 Польша — FREE",
-      "server": "103.17.203.156",
+      "server": "619d4dt.pl12.safetunn.shop",
       "server_port": 443,
-      "uuid": "696a23e6-12b3-43e6-bdfe-e5c0a9d21242",
-      "flow": "xtls-rprx-vision",
+      "uuid": "ae727302-8491-4887-b1c5-559cf7e348bf",
       "tls": {
         "enabled": true,
-        "server_name": "pl01.stillgrid.net",
+        "server_name": "619d4dt.pl12.safetunn.shop",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "qTqup8CcM30uUD6WZItyftJnC_BF7R8HGGTjlWRXHSo",
-          "short_id": "54e6b22bb76580ce"
+          "public_key": "CXF1K5dmtTlM-8FlEmfwBf8dPAI2LeLiNVSEVbYWID8",
+          "short_id": "3931b14844ada3ca"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇸🇪 Швеция — FREE",
-      "server": "138.199.55.246",
+      "server": "62.93.166.155",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -118,7 +116,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -142,9 +140,9 @@
     {
       "type": "vless",
       "tag": "🇺🇸 Резерв #1 — FREE",
-      "server": "38.145.220.193",
+      "server": "47.253.226.114",
       "server_port": 443,
-      "uuid": "07a4351f-f5c8-4739-b70a-f76c08c9c9a0",
+      "uuid": "055a1ce8-2a16-4a0d-a2c2-22826c9b2413",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
@@ -155,29 +153,29 @@
         },
         "reality": {
           "enabled": true,
-          "public_key": "vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY",
-          "short_id": "446efed1ff571486"
+          "public_key": "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc",
+          "short_id": ""
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇺🇸 Резерв #2 — FREE",
-      "server": "91.193.19.164",
-      "server_port": 44444,
-      "uuid": "696a23e6-12b3-43e6-bdfe-e5c0a9d21242",
+      "server": "159.89.87.21",
+      "server_port": 28190,
+      "uuid": "14c80e0e-f7ce-4991-94fc-99a1db4a9b1e",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "us01.stillgrid.net",
+        "server_name": "aws.amazon.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "2vftF-6DBvA_YW5FwiSTWamAvZWwNNFmNHCNoQGYxCE",
-          "short_id": "54e6b22bb76580ce"
+          "public_key": "ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno",
+          "short_id": ""
         }
       }
     },
