@@ -5,7 +5,7 @@
     "settings": {
       "vnext": [
         {
-          "address": "158.173.198.7",
+          "address": "87.82.206.16",
           "port": 52014,
           "users": [
             {
@@ -63,11 +63,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "107.149.35.16",
-          "port": 52014,
+          "address": "144.31.129.48",
+          "port": 443,
           "users": [
             {
-              "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+              "id": "991a2857-4944-42d7-b5da-cd62e102efee",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -79,10 +79,10 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "cloudflare.com",
-        "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-        "shortId": "d4b7e8c1a9f2b3e5",
-        "fingerprint": "random"
+        "serverName": "fi1.s812331.shop",
+        "publicKey": "Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE",
+        "shortId": "e5853a24e1dcb789",
+        "fingerprint": "firefox"
       }
     }
   },
@@ -92,11 +92,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "bcfac2g.pl4.fernpath.top",
+          "address": "dc56f0g.pl6.hopnode.icu",
           "port": 443,
           "users": [
             {
-              "id": "2572194e-39b2-4c45-a0a5-a29d3fb4c722",
+              "id": "55bd4521-3f45-4749-9855-6f37d0140984",
               "encryption": "none"
             }
           ]
@@ -107,13 +107,13 @@
       "network": "grpc",
       "security": "reality",
       "realitySettings": {
-        "serverName": "bcfac2g.pl4.fernpath.top",
-        "publicKey": "dEIda9r6Fo14Rqh8CdPKgB19psrZub6Rs0UB2XmrUjY",
-        "shortId": "ed2826587d6cd9a7",
-        "fingerprint": "firefox"
+        "serverName": "dc56f0g.pl6.hopnode.icu",
+        "publicKey": "TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E",
+        "shortId": "943707aa6d8f9300",
+        "fingerprint": "chrome"
       },
       "grpcSettings": {
-        "serviceName": "a3bc68a87656"
+        "serviceName": "f285e2f0f29d"
       }
     }
   },
@@ -152,26 +152,26 @@
     "settings": {
       "vnext": [
         {
-          "address": "maptiles-cdn.top",
+          "address": "xsru1.ddnsfree.com",
           "port": 443,
           "users": [
             {
-              "id": "f3a60b85-7c16-49bd-b984-d84e99a1f8eb",
-              "encryption": "none",
-              "flow": "xtls-rprx-vision"
+              "id": "c90395e6-2140-47ad-a54d-9b166729d3ef",
+              "encryption": "none"
             }
           ]
         }
       ]
     },
     "streamSettings": {
-      "network": "tcp",
-      "security": "reality",
-      "realitySettings": {
-        "serverName": "maptiles-cdn.top",
-        "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-        "shortId": "a8",
-        "fingerprint": "firefox"
+      "network": "grpc",
+      "security": "tls",
+      "tlsSettings": {
+        "serverName": "xsru1.ddnsfree.com",
+        "fingerprint": "edge"
+      },
+      "grpcSettings": {
+        "serviceName": "grpc-ru"
       }
     }
   },
@@ -210,11 +210,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "216.219.92.181",
-          "port": 25323,
+          "address": "185.95.231.156",
+          "port": 443,
           "users": [
             {
-              "id": "53a44f0c-a480-4042-802c-92e796ed77c9",
+              "id": "1f8cf47a-b66a-4916-979f-26edfcf44eea",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -226,10 +226,10 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "cdn-usa.peregrine-sub.net",
-        "publicKey": "MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4",
-        "shortId": "9b4f3c3936a17085",
-        "fingerprint": "firefox"
+        "serverName": "www.apple.com",
+        "publicKey": "8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To",
+        "shortId": "a3a578ab",
+        "fingerprint": "chrome"
       }
     }
   }
