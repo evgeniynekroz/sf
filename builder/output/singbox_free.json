@@ -25,7 +25,7 @@
     {
       "type": "vless",
       "tag": "🇩🇪 Германия — FREE",
-      "server": "158.173.199.7",
+      "server": "87.86.208.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -46,42 +46,42 @@
     {
       "type": "vless",
       "tag": "🇳🇱 Нидерланды — FREE",
-      "server": "179.253.160.51",
+      "server": "5.104.74.56",
       "server_port": 8443,
-      "uuid": "5cddd303-5908-4838-b90f-edc5044ff969",
+      "uuid": "41ec94ff-d613-43e7-8dbd-ecafa037e74a",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "nl20.zelviroi.org",
+        "server_name": "forum-nl3-p1.ovchinkasp.ru",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "ilbq6Njk7yI7eFVcESkLcZoO3XGoalnQpDXY1AjYekE",
-          "short_id": "d81829213f791f06"
+          "public_key": "puUw2FjD9eKsQ03-2VUlZFVIfUHMdyC3DJfY-F9GqUk",
+          "short_id": "6ae2164ee00388c7"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇫🇮 Финляндия — FREE",
-      "server": "107.149.35.16",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "server": "144.31.129.48",
+      "server_port": 443,
+      "uuid": "991a2857-4944-42d7-b5da-cd62e102efee",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "cloudflare.com",
+        "server_name": "fi1.s812331.shop",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
+          "public_key": "Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE",
+          "short_id": "e5853a24e1dcb789"
         }
       }
     },
@@ -139,28 +139,7 @@
     },
     {
       "type": "vless",
-      "tag": "🇬🇧 Резерв #1 — FREE",
-      "server": "176.126.194.7",
-      "server_port": 52014,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇸 Резерв #2 — FREE",
+      "tag": "🇺🇸 Резерв #1 — FREE",
       "server": "47.253.226.114",
       "server_port": 443,
       "uuid": "055a1ce8-2a16-4a0d-a2c2-22826c9b2413",
@@ -176,6 +155,27 @@
           "enabled": true,
           "public_key": "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc",
           "short_id": ""
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 Резерв #2 — FREE",
+      "server": "216.219.92.181",
+      "server_port": 25323,
+      "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn-usa.peregrine-sub.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4",
+          "short_id": "9b4f3c3936a17085"
         }
       }
     },
@@ -197,7 +197,7 @@
         "🇵🇱 Польша — FREE",
         "🇸🇪 Швеция — FREE",
         "🇷🇺 Россия LTE — FREE",
-        "🇬🇧 Резерв #1 — FREE",
+        "🇺🇸 Резерв #1 — FREE",
         "🇺🇸 Резерв #2 — FREE"
       ],
       "url": "http://cp.cloudflare.com/generate_204",
@@ -215,7 +215,7 @@
         "🇵🇱 Польша — FREE",
         "🇸🇪 Швеция — FREE",
         "🇷🇺 Россия LTE — FREE",
-        "🇬🇧 Резерв #1 — FREE",
+        "🇺🇸 Резерв #1 — FREE",
         "🇺🇸 Резерв #2 — FREE",
         "direct"
       ],
