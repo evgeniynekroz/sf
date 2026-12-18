@@ -25,7 +25,7 @@
     {
       "type": "vless",
       "tag": "🇩🇪 Германия — FREE",
-      "server": "151.242.31.34",
+      "server": "158.173.197.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -34,7 +34,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -67,21 +67,21 @@
     {
       "type": "vless",
       "tag": "🇫🇮 Финляндия — FREE",
-      "server": "144.31.129.48",
+      "server": "109.66.98.89",
       "server_port": 443,
-      "uuid": "991a2857-4944-42d7-b5da-cd62e102efee",
+      "uuid": "e21179eb-07f0-4ca9-85ad-85abb02f5275",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "fi1.s812331.shop",
+        "server_name": "f0d6a8t.fi11.hopnode.icu",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE",
-          "short_id": "e5853a24e1dcb789"
+          "public_key": "pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs",
+          "short_id": "e4df9a46ae4246b7"
         }
       }
     },
@@ -140,9 +140,9 @@
     {
       "type": "vless",
       "tag": "🇺🇸 Резерв #1 — FREE",
-      "server": "38.145.220.193",
+      "server": "47.253.226.114",
       "server_port": 443,
-      "uuid": "07a4351f-f5c8-4739-b70a-f76c08c9c9a0",
+      "uuid": "055a1ce8-2a16-4a0d-a2c2-22826c9b2413",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
@@ -153,8 +153,8 @@
         },
         "reality": {
           "enabled": true,
-          "public_key": "vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY",
-          "short_id": "446efed1ff571486"
+          "public_key": "Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc",
+          "short_id": ""
         }
       }
     },
