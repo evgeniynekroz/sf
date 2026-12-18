@@ -46,21 +46,21 @@
     {
       "type": "vless",
       "tag": "🇳🇱 Нидерланды — FREE",
-      "server": "5.104.74.56",
+      "server": "179.253.160.51",
       "server_port": 8443,
-      "uuid": "41ec94ff-d613-43e7-8dbd-ecafa037e74a",
+      "uuid": "5cddd303-5908-4838-b90f-edc5044ff969",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "forum-nl3-p1.ovchinkasp.ru",
+        "server_name": "nl20.zelviroi.org",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "edge"
         },
         "reality": {
           "enabled": true,
-          "public_key": "puUw2FjD9eKsQ03-2VUlZFVIfUHMdyC3DJfY-F9GqUk",
-          "short_id": "6ae2164ee00388c7"
+          "public_key": "ilbq6Njk7yI7eFVcESkLcZoO3XGoalnQpDXY1AjYekE",
+          "short_id": "d81829213f791f06"
         }
       }
     },
@@ -161,21 +161,21 @@
     {
       "type": "vless",
       "tag": "🇺🇸 Резерв #2 — FREE",
-      "server": "216.219.92.181",
-      "server_port": 25323,
-      "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9",
+      "server": "159.89.87.21",
+      "server_port": 28190,
+      "uuid": "14c80e0e-f7ce-4991-94fc-99a1db4a9b1e",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "cdn-usa.peregrine-sub.net",
+        "server_name": "aws.amazon.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "MV2M8Vs3Gkznnm9OZXaPzkqU04IgY6j-a6bJBTy6Hl4",
-          "short_id": "9b4f3c3936a17085"
+          "public_key": "ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno",
+          "short_id": ""
         }
       }
     },
