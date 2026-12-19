@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T11:45:05.886523+00:00",
+  "updated_at": "2026-12-19T16:49:03.686010+00:00",
   "vip": [
     {
       "label": "🇩🇪 ⚡️ Германия — Premium",
@@ -22,12 +22,8 @@
       "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.197.16:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#EE"
     },
     {
-      "label": "🇵🇱 ⚡️ Польша — Premium",
-      "uri": "vless://3716f057-f2d3-4924-8998-7a5729af7304@81.90.17.116:777?encryption=none&security=reality&sni=it.nvidia.com&fp=chrome&pbk=gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU&sid=8a0cce76&type=grpc&mode=gun&authority=&serviceName=#PL"
-    },
-    {
       "label": "🇸🇪 ⚡️ Швеция — Premium",
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@62.93.166.168:52014?encryption=none&flow=xtls-rprx-vision&fp=chrome&headerType=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#SE"
+      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@194.45.47.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#SE"
     },
     {
       "label": "🇸🇪 ⚡️ Швеция (Hysteria 2) — Premium",
@@ -35,7 +31,7 @@
     },
     {
       "label": "🇦🇹 ⚡️ Австрия — Premium",
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.110.60.97:52014?security=reality&type=tcp&packetEncoding=xudp&sni=cloudflare.com&fp=firefox&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#🇦🇹"
+      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.110.60.79:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#🇦🇹"
     },
     {
       "label": "🇬🇧 Великобритания — Premium",
@@ -50,12 +46,8 @@
       "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@168.222.66.16:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=chrome&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=/#TR"
     },
     {
-      "label": "🇰🇿 Казахстан — Premium",
-      "uri": "vless://adef9c8a-7d40-45c6-86a5-83aa26990e25@196.198.111.230:8443?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&flow=xtls-rprx-vision&sni=6b128932-v4.cervantes.org.uk#KZ"
-    },
-    {
       "label": "🇯🇵 Япония — Premium",
-      "uri": "vless://66171cbe-0b4b-4b24-99f6-d5a822f4dc9a@158.101.151.157:443?flow=xtls-rprx-vision&fp=chrome&path=%2F&pbk=99eQkMBHqOEKororOWKFlmH8M0o9VaVpV9w1vQIxhz8&security=reality&sid=684c7531e599dec0&sni=www.microsoft.com&type=tcp#JP"
+      "uri": "vless://7d68db13-75fc-4b2f-a2c6-e4923dc3d308@103.137.215.121:443?flow=xtls-rprx-vision&fp=chrome&pbk=Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA&security=reality&sid=9de0781494911ff3&sni=www.apple.com&type=tcp#🇯🇵"
     },
     {
       "label": "🇮🇹 Италия — Premium",
@@ -66,36 +58,40 @@
       "uri": "vless://b81b4d1b-7f20-48f1-82dc-d24bef898cab@161.97.160.224:443?encryption=none&flow=xtls-rprx-vision&pbk=33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0&security=reality&sid=e6&sni=passport.yandex.ru&type=tcp#🇫🇷"
     },
     {
-      "label": "🇬🇧 Резерв #1 — Premium",
-      "uri": "hy2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.80:13337?insecure=1&sni=uk-tube-01.stre4m.net#hysteria2-2074433174"
+      "label": "🇵🇱 ⚡️ Польша — Premium",
+      "uri": "vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?encryption=none&flow=xtls-rprx-vision&pbk=xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E&security=reality&sid=fa3ea655619a3e78&sni=www.cloudflare.com&type=raw#🇵🇱"
     },
     {
-      "label": "🇩🇪 ⚡️ Резерв #2 — Premium",
+      "label": "🇷🇺 Россия — Premium",
+      "uri": "vless://11b8205b-0c7a-4d53-afcb-f2f06b8b9fdf@5.231.240.131:8443?security=reality&encryption=none&pbk=3RUgfhmxVJRfeVCXTaS2wsCR1mkAQoMUP_2_rXktYX4&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=storage.yandex.ru&sid=9f3c71a2b8d4e5f6#Бесплатный"
+    },
+    {
+      "label": "🇩🇪 ⚡️ Резерв #1 — Premium",
       "uri": "hy2://M2NbFywBXjS9Ova8SgqRrQkp@de-tg.fastlanehosting.ru:443?#hysteria2-1832765996"
     },
     {
-      "label": "🇺🇸 Резерв #3 — Premium",
+      "label": "🇺🇸 Резерв #2 — Premium",
       "uri": "hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@3.16.50.88:443?insecure=1&sni=vpn-us-004.fastervpn.world#hysteria2-2074289217"
     },
     {
-      "label": "🇯🇵 Резерв #4 — Premium",
-      "uri": "hy2://usqmqUKJFIlCmvkCNSY64L3k@8.209.247.109:443?insecure=1&sni=bing.com#hysteria2-1827145159"
+      "label": "🇯🇵 Резерв #3 — Premium",
+      "uri": "hy2://9df5fd4683520f3ca1b87bf140efd3e3@185.184.223.135:443?insecure=1&sni=bing.com#hysteria2-2132317594"
     },
     {
-      "label": "🇯🇵 Резерв #5 — Premium",
+      "label": "🇯🇵 Резерв #4 — Premium",
       "uri": "hy2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=bing.com#hysteria2-2052923665"
     },
     {
+      "label": "🇫🇷 Резерв #5 — Premium",
+      "uri": "hy2://1beb216e3f60aea9555dae60d219a5ca@152.69.231.175:50160?insecure=1&sni=152-69-231-175.liao.kdns.fr#hysteria2-1875814472"
+    },
+    {
       "label": "🇷🇺 LTE — Premium",
-      "uri": "hysteria2://a53c42e5-6cce-4238-b894-bf6fa67a410c@189.74.114.179:54183?sni=edge.rivenelo.top#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D"
+      "uri": "vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7ggVW5pdGVkIFN0YXRlcywgV2FzaGluZ3RvbiBELkMuIHwgW0JMXSIsImFkZCI6IjE1MS4yNDIuMzEuMTUwIiwicG9ydCI6IjExMzcxIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwiaG9zdCI6IiIsInBhdGgiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImFscG4iOiIiLCJmcCI6IiJ9"
     },
     {
-      "label": "🇷🇺 LTE #2 — Premium",
-      "uri": "vless://a53c42e5-6cce-4238-b894-bf6fa67a410c@45.128.131.16:443?flow=xtls-rprx-vision&security=reality&sni=atlanticmesh.top&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%5B%2ACIDR%5D"
-    },
-    {
-      "label": "🇷🇺 LTE #3 — Premium",
-      "uri": "vless://a53c42e5-6cce-4238-b894-bf6fa67a410c@189.74.117.36:443?flow=xtls-rprx-vision&security=reality&sni=apiv2.navorel.my&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&sid=a8&fp=chrome#%F0%9F%87%AB%F0%9F%87%B7%20France%20%7C%20%5B%2ACIDR%5D"
+      "label": "🇺🇸 Резерв #2 — FREE",
+      "uri": "vless://327b1113-049e-4256-8d72-8815643dbb65@148.135.86.162:10000?security=reality&encryption=none&pbk=DCbnS4mIPc1W2-wI0MGHhykwzf2nVuZvBadErSE6MxU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=addons.mozilla.org&sid=a1b2c3d4#🇺🇸"
     }
   ],
   "free": [
@@ -112,24 +108,24 @@
       "uri": "vless://fab71197-5598-4a76-bbae-2fa987aee399@45.15.165.61:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=fi.nepulsed.org&fp=firefox&pbk=vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0&sid=2d68a3ea032368b8&type=tcp&headerType=none&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI#🇺🇸"
     },
     {
-      "label": "🇵🇱 Польша — FREE",
-      "uri": "vless://3716f057-f2d3-4924-8998-7a5729af7304@81.90.17.116:777?encryption=none&security=reality&sni=it.nvidia.com&fp=chrome&pbk=gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU&sid=8a0cce76&type=grpc&mode=gun&authority=&serviceName=#PL"
+      "label": "🇸🇪 Швеция — FREE",
+      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@194.45.47.7:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=cloudflare.com&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#SE"
     },
     {
-      "label": "🇸🇪 Швеция — FREE",
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@62.93.166.168:52014?encryption=none&flow=xtls-rprx-vision&fp=chrome&headerType=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#SE"
+      "label": "🇪🇪 Эстония — FREE",
+      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.197.16:52014?encryption=none&flow=xtls-rprx-vision&fp=&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#EE"
     },
     {
       "label": "🇷🇺 Россия LTE — FREE",
-      "uri": "hysteria2://a53c42e5-6cce-4238-b894-bf6fa67a410c@189.74.114.179:54183?sni=edge.rivenelo.top#%F0%9F%87%A7%F0%9F%87%AC%20Bulgaria%20%5B%2ACIDR%5D"
+      "uri": "vmess://eyJ2IjoiMiIsInBzIjoi8J+HuvCfh7ggVW5pdGVkIFN0YXRlcywgV2FzaGluZ3RvbiBELkMuIHwgW0JMXSIsImFkZCI6IjE1MS4yNDIuMzEuMTUwIiwicG9ydCI6IjExMzcxIiwiaWQiOiI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiJub25lIiwiaG9zdCI6IiIsInBhdGgiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJ4bWZobHB5LmNvbSIsImFscG4iOiIiLCJmcCI6IiJ9"
     },
     {
       "label": "🇺🇸 Резерв #1 — FREE",
       "uri": "vless://07a4351f-f5c8-4739-b70a-f76c08c9c9a0@38.145.220.193:443?security=reality&encryption=none&pbk=vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=446efed1ff571486#🇺🇸"
     },
     {
-      "label": "🇬🇧 Резерв #2 — FREE",
-      "uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@176.126.192.16:52014?flow=xtls-rprx-vision&fp=random&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#GB"
+      "label": "🇺🇸 Резерв #2 — FREE",
+      "uri": "vless://327b1113-049e-4256-8d72-8815643dbb65@148.135.86.162:10000?security=reality&encryption=none&pbk=DCbnS4mIPc1W2-wI0MGHhykwzf2nVuZvBadErSE6MxU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=addons.mozilla.org&sid=a1b2c3d4#🇺🇸"
     }
   ]
 }
