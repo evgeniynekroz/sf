@@ -63,11 +63,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "45.15.165.61",
+          "address": "144.31.129.48",
           "port": 443,
           "users": [
             {
-              "id": "fab71197-5598-4a76-bbae-2fa987aee399",
+              "id": "991a2857-4944-42d7-b5da-cd62e102efee",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -79,10 +79,10 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "fi.nepulsed.org",
-        "publicKey": "vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0",
-        "shortId": "2d68a3ea032368b8",
-        "fingerprint": "firefox"
+        "serverName": "fi1.s812331.shop",
+        "publicKey": "Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE",
+        "shortId": "e5853a24e1dcb789",
+        "fingerprint": "chrome"
       }
     }
   },
@@ -146,30 +146,25 @@
   },
   {
     "tag": "🇷🇺 Россия LTE — FREE",
-    "protocol": "vless",
+    "protocol": "trojan",
     "settings": {
-      "vnext": [
+      "servers": [
         {
-          "address": "89.19.221.63",
+          "address": "172.66.147.100",
           "port": 443,
-          "users": [
-            {
-              "id": "e75aa25b-774c-4631-80a1-7fa08a3ff95e",
-              "encryption": "none",
-              "flow": "xtls-rprx-vision"
-            }
-          ]
+          "password": "273e3ba1-ef63-47c1-88db-c368bf1e8736"
         }
       ]
     },
     "streamSettings": {
-      "network": "tcp",
-      "security": "reality",
-      "realitySettings": {
-        "serverName": "kz.tsukicloud.com",
-        "publicKey": "JCRDQwPABZcAXkCVRKG1KmXR_RccMXu-uEHzMs2_fAA",
-        "shortId": "3546d6dbe98ad15d",
+      "network": "ws",
+      "security": "tls",
+      "tlsSettings": {
+        "serverName": "musetest.pages.dev",
         "fingerprint": "chrome"
+      },
+      "wsSettings": {
+        "path": "/"
       }
     }
   },

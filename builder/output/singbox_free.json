@@ -67,21 +67,21 @@
     {
       "type": "vless",
       "tag": "🇫🇮 Финляндия — FREE",
-      "server": "45.15.165.61",
+      "server": "144.31.129.48",
       "server_port": 443,
-      "uuid": "fab71197-5598-4a76-bbae-2fa987aee399",
+      "uuid": "991a2857-4944-42d7-b5da-cd62e102efee",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "fi.nepulsed.org",
+        "server_name": "fi1.s812331.shop",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0",
-          "short_id": "2d68a3ea032368b8"
+          "public_key": "Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE",
+          "short_id": "e5853a24e1dcb789"
         }
       }
     },
@@ -128,24 +128,19 @@
       }
     },
     {
-      "type": "vless",
+      "type": "trojan",
       "tag": "🇷🇺 Россия LTE — FREE",
-      "server": "89.19.221.63",
+      "server": "172.66.147.100",
       "server_port": 443,
-      "uuid": "e75aa25b-774c-4631-80a1-7fa08a3ff95e",
-      "flow": "xtls-rprx-vision",
+      "password": "273e3ba1-ef63-47c1-88db-c368bf1e8736",
       "tls": {
         "enabled": true,
-        "server_name": "kz.tsukicloud.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "JCRDQwPABZcAXkCVRKG1KmXR_RccMXu-uEHzMs2_fAA",
-          "short_id": "3546d6dbe98ad15d"
-        }
+        "server_name": "musetest.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {}
       }
     },
     {
