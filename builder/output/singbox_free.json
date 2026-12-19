@@ -25,91 +25,94 @@
     {
       "type": "vless",
       "tag": "🇩🇪 Германия — FREE",
-      "server": "clash.zehh.de5.net",
+      "server": "78.47.57.251",
       "server_port": 443,
-      "uuid": "753c69a3-c2c5-42fc-b212-d65be44eff11",
+      "uuid": "df51af29-7422-4aa7-84ce-6b3a02f06572",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "gateway.icloud.com",
+        "server_name": "www.asus.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "MTckR4GDlgw8BzqJQh5l5f9N_kUyc1RdkY4otPcmEV0",
-          "short_id": "c5265be9bcd5c30c"
+          "public_key": "XlmKBwO7OHMchXlNNntDNZ9de946d3_2ot8R-mPZmXE",
+          "short_id": "a7eaa85e1caf87f3"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇳🇱 Нидерланды — FREE",
-      "server": "179.253.160.51",
-      "server_port": 8443,
-      "uuid": "5cddd303-5908-4838-b90f-edc5044ff969",
+      "server": "212.118.55.76",
+      "server_port": 443,
+      "uuid": "bc91db10-1fa1-4af2-8210-19f289214eb1",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "nl20.zelviroi.org",
+        "server_name": "nl7.nfnpx.online",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "ilbq6Njk7yI7eFVcESkLcZoO3XGoalnQpDXY1AjYekE",
-          "short_id": "d81829213f791f06"
+          "public_key": "dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I",
+          "short_id": "76fcb5564b425e62"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇫🇮 Финляндия — FREE",
-      "server": "144.31.129.48",
+      "server": "45.15.165.61",
       "server_port": 443,
-      "uuid": "991a2857-4944-42d7-b5da-cd62e102efee",
+      "uuid": "fab71197-5598-4a76-bbae-2fa987aee399",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "fi1.s812331.shop",
+        "server_name": "fi.nepulsed.org",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE",
-          "short_id": "e5853a24e1dcb789"
+          "public_key": "vihCsS0IvXMalJr3bUn2f85Y598_IVXfYSV7OFG6Pz0",
+          "short_id": "2d68a3ea032368b8"
         }
       }
     },
     {
       "type": "vless",
       "tag": "🇵🇱 Польша — FREE",
-      "server": "150.241.87.52",
-      "server_port": 443,
-      "uuid": "ecc0e60a-f2cc-4266-8353-b228df89730a",
-      "flow": "xtls-rprx-vision",
+      "server": "81.90.17.116",
+      "server_port": 777,
+      "uuid": "3716f057-f2d3-4924-8998-7a5729af7304",
       "tls": {
         "enabled": true,
-        "server_name": "pl.galacticworld.online",
+        "server_name": "it.nvidia.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4",
-          "short_id": ""
+          "public_key": "gZOtLZfYWKRYVhsOy4Ks9-mxZRxRyQ3BTpSUOsKafyU",
+          "short_id": "8a0cce76"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": ""
       }
     },
     {
       "type": "vless",
       "tag": "🇸🇪 Швеция — FREE",
-      "server": "151.247.88.25",
+      "server": "62.93.166.168",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -128,45 +131,20 @@
       }
     },
     {
-      "type": "trojan",
+      "type": "hysteria2",
       "tag": "🇷🇺 Россия LTE — FREE",
-      "server": "172.66.147.100",
-      "server_port": 443,
-      "password": "273e3ba1-ef63-47c1-88db-c368bf1e8736",
+      "server": "189.74.114.179",
+      "server_port": 54183,
+      "password": "a53c42e5-6cce-4238-b894-bf6fa67a410c",
       "tls": {
         "enabled": true,
-        "server_name": "musetest.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {}
+        "server_name": "edge.rivenelo.top",
+        "insecure": false
       }
     },
     {
       "type": "vless",
       "tag": "🇺🇸 Резерв #1 — FREE",
-      "server": "173.249.207.201",
-      "server_port": 443,
-      "uuid": "5d35fcae-4237-4793-a486-9d10288e2e88",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "aws.amazon.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "0W0qZu1-eOksQDK3kM8pcea-UzJNR4hRBY0XkPLNy2E",
-          "short_id": "d1c51c91c8878dc1"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇺🇸 Резерв #2 — FREE",
       "server": "38.145.220.193",
       "server_port": 443,
       "uuid": "07a4351f-f5c8-4739-b70a-f76c08c9c9a0",
@@ -182,6 +160,27 @@
           "enabled": true,
           "public_key": "vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY",
           "short_id": "446efed1ff571486"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇬🇧 Резерв #2 — FREE",
+      "server": "176.126.192.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
         }
       }
     },
@@ -204,7 +203,7 @@
         "🇸🇪 Швеция — FREE",
         "🇷🇺 Россия LTE — FREE",
         "🇺🇸 Резерв #1 — FREE",
-        "🇺🇸 Резерв #2 — FREE"
+        "🇬🇧 Резерв #2 — FREE"
       ],
       "url": "http://cp.cloudflare.com/generate_204",
       "interval": "300s",
@@ -222,7 +221,7 @@
         "🇸🇪 Швеция — FREE",
         "🇷🇺 Россия LTE — FREE",
         "🇺🇸 Резерв #1 — FREE",
-        "🇺🇸 Резерв #2 — FREE",
+        "🇬🇧 Резерв #2 — FREE",
         "direct"
       ],
       "default": "⚡️ Авто-выбор (Лучший пинг)"
