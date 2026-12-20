@@ -23,27 +23,6 @@
   ],
   "outbounds": [
     {
-      "type": "vless",
-      "tag": "🇩🇪 ⚡️ Германия — Premium",
-      "server": "151.241.173.174",
-      "server_port": 443,
-      "uuid": "188d6799-e350-489d-929a-9a598fdf187f",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.apple.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "z2iQILvRZy1tKmZcpgxDIl8re0M6NikdeJxyGEdUTAU",
-          "short_id": "e868a1491c7bbafe"
-        }
-      }
-    },
-    {
       "type": "hysteria2",
       "tag": "🇩🇪 ⚡️ Германия (Hysteria 2) — Premium",
       "server": "de-tg.fastlanehosting.ru",
@@ -53,27 +32,6 @@
         "enabled": true,
         "server_name": "de-tg.fastlanehosting.ru",
         "insecure": false
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇳🇱 ⚡️ Нидерланды — Premium",
-      "server": "179.253.160.51",
-      "server_port": 8443,
-      "uuid": "5cddd303-5908-4838-b90f-edc5044ff969",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "nl20.zelviroi.org",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "edge"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "ilbq6Njk7yI7eFVcESkLcZoO3XGoalnQpDXY1AjYekE",
-          "short_id": "d81829213f791f06"
-        }
       }
     },
     {
@@ -173,6 +131,18 @@
       }
     },
     {
+      "type": "hysteria2",
+      "tag": "🇦🇹 ⚡️ Австрия (Hysteria 2) — Premium",
+      "server": "82.148.252.160",
+      "server_port": 443,
+      "password": "559d806f-8143-441f-b785-ae61898ce88b",
+      "tls": {
+        "enabled": true,
+        "server_name": "at-184-bv5n.oldertown.ru",
+        "insecure": false
+      }
+    },
+    {
       "type": "vless",
       "tag": "🇬🇧 Великобритания — Premium",
       "server": "176.126.192.16",
@@ -196,21 +166,21 @@
     {
       "type": "vless",
       "tag": "🇺🇸 США — Premium",
-      "server": "148.135.86.162",
-      "server_port": 10000,
-      "uuid": "327b1113-049e-4256-8d72-8815643dbb65",
+      "server": "47.251.108.158",
+      "server_port": 443,
+      "uuid": "975fc322-6e38-434b-a53c-d39fed49b9a9",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "addons.mozilla.org",
+        "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "qq"
         },
         "reality": {
           "enabled": true,
-          "public_key": "DCbnS4mIPc1W2-wI0MGHhykwzf2nVuZvBadErSE6MxU",
-          "short_id": "a1b2c3d4"
+          "public_key": "SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs",
+          "short_id": "896f52ba2cfca903"
         }
       }
     },
@@ -259,13 +229,55 @@
     {
       "type": "vless",
       "tag": "🇮🇹 Италия — Premium",
-      "server": "202.50.253.43",
+      "server": "81.22.36.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
         "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇫🇷 Франция — Premium",
+      "server": "38.180.154.151",
+      "server_port": 443,
+      "uuid": "9e5ca0ff-2d8d-49cb-9e4f-c3a82231cfc2",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "fr2.nfnpx.online",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "HlVA72IcquHgtVxW5zOgGZgZ5g-Lcam_BAuwzgWtGzU",
+          "short_id": "727925419f61954b"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇷🇺 Россия — Premium",
+      "server": "66.163.125.120",
+      "server_port": 8443,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "adfstat.yandex.ru",
         "utls": {
           "enabled": true,
           "fingerprint": "random"
@@ -279,22 +291,43 @@
     },
     {
       "type": "vless",
-      "tag": "🇫🇷 Франция — Premium",
-      "server": "31.97.199.38",
+      "tag": "🇳🇱 ⚡️ Нидерланды — Premium",
+      "server": "179.253.160.51",
       "server_port": 8443,
-      "uuid": "0b7d73f8-0965-4c17-8709-3b86d2eeff86",
+      "uuid": "5cddd303-5908-4838-b90f-edc5044ff969",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "africamediaconnect.fr",
+        "server_name": "nl20.zelviroi.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "ilbq6Njk7yI7eFVcESkLcZoO3XGoalnQpDXY1AjYekE",
+          "short_id": "d81829213f791f06"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇩🇪 ⚡️ Германия — Premium",
+      "server": "109.66.98.63",
+      "server_port": 443,
+      "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "33999at.de22.hopnode.icu",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "GcraWawjMdjBJLD_HvSZ3BQuHvFnSWjbesCkMeCaITY",
-          "short_id": "5b4a12ef7e1694dd"
+          "public_key": "HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q",
+          "short_id": "217d9020b82aa769"
         }
       }
     },
@@ -312,7 +345,19 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇺🇸 Резерв #2 — Premium",
+      "tag": "🇳🇱 ⚡️ Резерв #2 — Premium",
+      "server": "88.216.63.92",
+      "server_port": 443,
+      "password": "432a6c28-d3f3-4738-9324-a94141ae01f4",
+      "tls": {
+        "enabled": true,
+        "server_name": "nl-vlh.w-mebel.pro",
+        "insecure": false
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇺🇸 Резерв #3 — Premium",
       "server": "3.16.50.88",
       "server_port": 443,
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
@@ -324,7 +369,7 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇯🇵 Резерв #3 — Premium",
+      "tag": "🇯🇵 Резерв #4 — Premium",
       "server": "185.184.223.135",
       "server_port": 443,
       "password": "9df5fd4683520f3ca1b87bf140efd3e3",
@@ -336,25 +381,13 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇯🇵 Резерв #4 — Premium",
+      "tag": "🇯🇵 Резерв #5 — Premium",
       "server": "8.211.175.236",
       "server_port": 8443,
       "password": "u63SxILNwtrQZ7Y1ZrFaZfsA",
       "tls": {
         "enabled": true,
         "server_name": "8.211.175.236",
-        "insecure": true
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇯🇵 Резерв #5 — Premium",
-      "server": "129.225.181.46",
-      "server_port": 8443,
-      "password": "oracle_hy2_pass_2026",
-      "tls": {
-        "enabled": true,
-        "server_name": "bing.com",
         "insecure": true
       }
     },
@@ -374,7 +407,7 @@
     {
       "type": "vmess",
       "tag": "🇷🇺 LTE #2 — Premium",
-      "server": "93.177.115.87",
+      "server": "93.177.115.33",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -387,7 +420,7 @@
     {
       "type": "vmess",
       "tag": "🇷🇺 LTE #3 — Premium",
-      "server": "93.177.115.33",
+      "server": "93.177.115.87",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -395,6 +428,27 @@
       "tls": {
         "enabled": true,
         "server_name": "xmfhlpy.com"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇺🇸 Резерв #2 — FREE",
+      "server": "47.251.25.74",
+      "server_port": 443,
+      "uuid": "18805ff3-b420-45de-af18-93be14024ae8",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.amazon.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "H56cOJhw0xw76lDEpt7IuJJmVGemK6_CK34KtHwDMX8",
+          "short_id": ""
+        }
       }
     },
     {
@@ -409,28 +463,31 @@
       "type": "urltest",
       "tag": "⚡️ Авто-выбор (Лучший пинг)",
       "outbounds": [
-        "🇩🇪 ⚡️ Германия — Premium",
         "🇩🇪 ⚡️ Германия (Hysteria 2) — Premium",
-        "🇳🇱 ⚡️ Нидерланды — Premium",
         "🇫🇮 ⚡️ Финляндия — Premium",
         "🇪🇪 ⚡️ Эстония — Premium",
         "🇸🇪 ⚡️ Швеция — Premium",
         "🇸🇪 ⚡️ Швеция (Hysteria 2) — Premium",
         "🇦🇹 ⚡️ Австрия — Premium",
+        "🇦🇹 ⚡️ Австрия (Hysteria 2) — Premium",
         "🇬🇧 Великобритания — Premium",
         "🇺🇸 США — Premium",
         "🇹🇷 Турция — Premium",
         "🇯🇵 Япония — Premium",
         "🇮🇹 Италия — Premium",
         "🇫🇷 Франция — Premium",
+        "🇷🇺 Россия — Premium",
+        "🇳🇱 ⚡️ Нидерланды — Premium",
+        "🇩🇪 ⚡️ Германия — Premium",
         "🇩🇪 ⚡️ Резерв #1 — Premium",
-        "🇺🇸 Резерв #2 — Premium",
-        "🇯🇵 Резерв #3 — Premium",
+        "🇳🇱 ⚡️ Резерв #2 — Premium",
+        "🇺🇸 Резерв #3 — Premium",
         "🇯🇵 Резерв #4 — Premium",
         "🇯🇵 Резерв #5 — Premium",
         "🇷🇺 LTE — Premium",
         "🇷🇺 LTE #2 — Premium",
-        "🇷🇺 LTE #3 — Premium"
+        "🇷🇺 LTE #3 — Premium",
+        "🇺🇸 Резерв #2 — FREE"
       ],
       "url": "http://cp.cloudflare.com/generate_204",
       "interval": "300s",
@@ -441,28 +498,31 @@
       "tag": "💎 HQRay VPN",
       "outbounds": [
         "⚡️ Авто-выбор (Лучший пинг)",
-        "🇩🇪 ⚡️ Германия — Premium",
         "🇩🇪 ⚡️ Германия (Hysteria 2) — Premium",
-        "🇳🇱 ⚡️ Нидерланды — Premium",
         "🇫🇮 ⚡️ Финляндия — Premium",
         "🇪🇪 ⚡️ Эстония — Premium",
         "🇸🇪 ⚡️ Швеция — Premium",
         "🇸🇪 ⚡️ Швеция (Hysteria 2) — Premium",
         "🇦🇹 ⚡️ Австрия — Premium",
+        "🇦🇹 ⚡️ Австрия (Hysteria 2) — Premium",
         "🇬🇧 Великобритания — Premium",
         "🇺🇸 США — Premium",
         "🇹🇷 Турция — Premium",
         "🇯🇵 Япония — Premium",
         "🇮🇹 Италия — Premium",
         "🇫🇷 Франция — Premium",
+        "🇷🇺 Россия — Premium",
+        "🇳🇱 ⚡️ Нидерланды — Premium",
+        "🇩🇪 ⚡️ Германия — Premium",
         "🇩🇪 ⚡️ Резерв #1 — Premium",
-        "🇺🇸 Резерв #2 — Premium",
-        "🇯🇵 Резерв #3 — Premium",
+        "🇳🇱 ⚡️ Резерв #2 — Premium",
+        "🇺🇸 Резерв #3 — Premium",
         "🇯🇵 Резерв #4 — Premium",
         "🇯🇵 Резерв #5 — Premium",
         "🇷🇺 LTE — Premium",
         "🇷🇺 LTE #2 — Premium",
         "🇷🇺 LTE #3 — Premium",
+        "🇺🇸 Резерв #2 — FREE",
         "direct"
       ],
       "default": "⚡️ Авто-выбор (Лучший пинг)"
