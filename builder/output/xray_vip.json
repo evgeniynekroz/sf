@@ -179,7 +179,7 @@
     "settings": {
       "vnext": [
         {
-          "address": "82.110.60.25",
+          "address": "82.110.60.106",
           "port": 52014,
           "users": [
             {
@@ -289,35 +289,6 @@
     }
   },
   {
-    "tag": "🇯🇵 Япония — Premium",
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "103.137.215.121",
-          "port": 443,
-          "users": [
-            {
-              "id": "7d68db13-75fc-4b2f-a2c6-e4923dc3d308",
-              "encryption": "none",
-              "flow": "xtls-rprx-vision"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "tcp",
-      "security": "reality",
-      "realitySettings": {
-        "serverName": "www.apple.com",
-        "publicKey": "Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA",
-        "shortId": "9de0781494911ff3",
-        "fingerprint": "chrome"
-      }
-    }
-  },
-  {
     "tag": "🇳🇴 Норвегия — Premium",
     "protocol": "shadowsocks",
     "settings": {
@@ -394,28 +365,33 @@
   },
   {
     "tag": "🇷🇺 LTE — Premium",
-    "protocol": "vmess",
+    "protocol": "vless",
     "settings": {
       "vnext": [
         {
-          "address": "151.242.31.42",
-          "port": 11371,
+          "address": "91.215.41.126",
+          "port": 443,
           "users": [
             {
-              "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-              "alterId": 0,
-              "security": "auto"
+              "id": "f09a79bf-d2f0-4f0e-b566-bd7366c40947",
+              "encryption": "none"
             }
           ]
         }
       ]
     },
     "streamSettings": {
-      "network": "tcp",
+      "network": "ws",
       "security": "tls",
       "tlsSettings": {
-        "serverName": "xmfhlpy.com",
-        "fingerprint": "chrome"
+        "serverName": "www.bluecanyongear.com",
+        "fingerprint": "android"
+      },
+      "wsSettings": {
+        "path": "/api/v3/basket/events?u=_gdUkD5m8w-8hPO8",
+        "headers": {
+          "Host": "www.bluecanyongear.com"
+        }
       }
     }
   },
@@ -425,7 +401,7 @@
     "settings": {
       "vnext": [
         {
-          "address": "151.242.31.114",
+          "address": "185.176.204.6",
           "port": 11371,
           "users": [
             {
@@ -452,7 +428,7 @@
     "settings": {
       "vnext": [
         {
-          "address": "185.176.204.6",
+          "address": "151.242.31.114",
           "port": 11371,
           "users": [
             {

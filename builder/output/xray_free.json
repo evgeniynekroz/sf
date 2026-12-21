@@ -146,28 +146,33 @@
   },
   {
     "tag": "🇷🇺 Россия LTE — FREE",
-    "protocol": "vmess",
+    "protocol": "vless",
     "settings": {
       "vnext": [
         {
-          "address": "151.242.31.42",
-          "port": 11371,
+          "address": "91.215.41.126",
+          "port": 443,
           "users": [
             {
-              "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
-              "alterId": 0,
-              "security": "auto"
+              "id": "f09a79bf-d2f0-4f0e-b566-bd7366c40947",
+              "encryption": "none"
             }
           ]
         }
       ]
     },
     "streamSettings": {
-      "network": "tcp",
+      "network": "ws",
       "security": "tls",
       "tlsSettings": {
-        "serverName": "xmfhlpy.com",
-        "fingerprint": "chrome"
+        "serverName": "www.bluecanyongear.com",
+        "fingerprint": "android"
+      },
+      "wsSettings": {
+        "path": "/api/v3/basket/events?u=_gdUkD5m8w-8hPO8",
+        "headers": {
+          "Host": "www.bluecanyongear.com"
+        }
       }
     }
   },

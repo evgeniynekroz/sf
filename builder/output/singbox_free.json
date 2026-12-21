@@ -128,16 +128,21 @@
       }
     },
     {
-      "type": "vmess",
+      "type": "vless",
       "tag": "🇷🇺 Россия LTE — FREE",
-      "server": "151.242.31.42",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "alter_id": 0,
+      "server": "91.215.41.126",
+      "server_port": 443,
+      "uuid": "f09a79bf-d2f0-4f0e-b566-bd7366c40947",
       "tls": {
         "enabled": true,
-        "server_name": "xmfhlpy.com"
+        "server_name": "www.bluecanyongear.com"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/api/v3/basket/events?u=_gdUkD5m8w-8hPO8",
+        "headers": {
+          "Host": "www.bluecanyongear.com"
+        }
       }
     },
     {
