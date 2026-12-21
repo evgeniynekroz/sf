@@ -63,11 +63,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "107.149.35.16",
-          "port": 52014,
+          "address": "144.31.129.48",
+          "port": 443,
           "users": [
             {
-              "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+              "id": "991a2857-4944-42d7-b5da-cd62e102efee",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -79,9 +79,9 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "cloudflare.com",
-        "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-        "shortId": "d4b7e8c1a9f2b3e5",
+        "serverName": "fi1.s812331.shop",
+        "publicKey": "Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE",
+        "shortId": "e5853a24e1dcb789",
         "fingerprint": "chrome"
       }
     }
@@ -121,11 +121,11 @@
     "settings": {
       "vnext": [
         {
-          "address": "87.242.127.51",
-          "port": 12496,
+          "address": "82.24.154.10",
+          "port": 443,
           "users": [
             {
-              "id": "c17d8208-1cdc-44cb-a16d-4484a9356396",
+              "id": "55bd4521-3f45-4749-9855-6f37d0140984",
               "encryption": "none",
               "flow": "xtls-rprx-vision"
             }
@@ -137,9 +137,9 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "pl29.static-s3.org",
-        "publicKey": "M4bIEFeV4wQZCKR19dbmDgDEoYQD0uXHKj9nfP4V7RQ",
-        "shortId": "8e9a2ce5d3aafcbd",
+        "serverName": "c739cet.pl6.hopnode.icu",
+        "publicKey": "KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI",
+        "shortId": "4fe1be6dc5eb3a59",
         "fingerprint": "firefox"
       }
     }
@@ -179,7 +179,7 @@
     "settings": {
       "vnext": [
         {
-          "address": "82.110.60.97",
+          "address": "82.110.60.25",
           "port": 52014,
           "users": [
             {
@@ -289,43 +289,18 @@
     }
   },
   {
-    "tag": "🇰🇿 Казахстан — Premium",
-    "protocol": "vmess",
-    "settings": {
-      "vnext": [
-        {
-          "address": "38.107.234.57",
-          "port": 80,
-          "users": [
-            {
-              "id": "567f4be5-12ab-42e1-b8d9-db6fd1fdd31c",
-              "alterId": 0,
-              "security": "auto"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "ws",
-      "security": "none",
-      "wsSettings": {
-        "path": "/vmess/"
-      }
-    }
-  },
-  {
     "tag": "🇯🇵 Япония — Premium",
     "protocol": "vless",
     "settings": {
       "vnext": [
         {
-          "address": "82.41.50.104",
-          "port": 20057,
+          "address": "103.137.215.121",
+          "port": 443,
           "users": [
             {
-              "id": "c597ad5d-e376-4681-9d5e-8210cdd0f59e",
-              "encryption": "none"
+              "id": "7d68db13-75fc-4b2f-a2c6-e4923dc3d308",
+              "encryption": "none",
+              "flow": "xtls-rprx-vision"
             }
           ]
         }
@@ -335,9 +310,9 @@
       "network": "tcp",
       "security": "reality",
       "realitySettings": {
-        "serverName": "aws.amazon.com",
-        "publicKey": "iirhrR9kcHOJ8sr0G51Aqk7xgVYJwl2aQMOnxqJI2F4",
-        "shortId": "46e3b75cd192562a",
+        "serverName": "www.apple.com",
+        "publicKey": "Nc7wIydanjj4LtDZvMI6UKR5Tbt1Tl2RmCTPFVbR3EA",
+        "shortId": "9de0781494911ff3",
         "fingerprint": "chrome"
       }
     }
@@ -419,17 +394,17 @@
   },
   {
     "tag": "🇷🇺 LTE — Premium",
-    "protocol": "vless",
+    "protocol": "vmess",
     "settings": {
       "vnext": [
         {
-          "address": "189.74.106.205",
-          "port": 443,
+          "address": "151.242.31.42",
+          "port": 11371,
           "users": [
             {
-              "id": "385c9c11-444a-4c71-bc6e-a0de545732a7",
-              "encryption": "none",
-              "flow": "xtls-rprx-vision"
+              "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+              "alterId": 0,
+              "security": "auto"
             }
           ]
         }
@@ -437,57 +412,26 @@
     },
     "streamSettings": {
       "network": "tcp",
-      "security": "reality",
-      "realitySettings": {
-        "serverName": "api.kieselgarten.top",
-        "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-        "shortId": "a8",
-        "fingerprint": "edge"
+      "security": "tls",
+      "tlsSettings": {
+        "serverName": "xmfhlpy.com",
+        "fingerprint": "chrome"
       }
     }
   },
   {
     "tag": "🇷🇺 LTE #2 — Premium",
-    "protocol": "vless",
+    "protocol": "vmess",
     "settings": {
       "vnext": [
         {
-          "address": "189.74.118.15",
-          "port": 443,
+          "address": "151.242.31.114",
+          "port": 11371,
           "users": [
             {
-              "id": "385c9c11-444a-4c71-bc6e-a0de545732a7",
-              "encryption": "none"
-            }
-          ]
-        }
-      ]
-    },
-    "streamSettings": {
-      "network": "grpc",
-      "security": "tls",
-      "tlsSettings": {
-        "serverName": "api.visteno.site",
-        "fingerprint": "chrome"
-      },
-      "grpcSettings": {
-        "serviceName": "r7Kp4mN9tQ2v"
-      }
-    }
-  },
-  {
-    "tag": "🇷🇺 LTE #3 — Premium",
-    "protocol": "vless",
-    "settings": {
-      "vnext": [
-        {
-          "address": "168.113.128.68",
-          "port": 20107,
-          "users": [
-            {
-              "id": "5002fc95-280d-4a7b-b119-dd3e00b61fa3",
-              "encryption": "none",
-              "flow": "xtls-rprx-vision"
+              "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+              "alterId": 0,
+              "security": "auto"
             }
           ]
         }
@@ -497,8 +441,35 @@
       "network": "tcp",
       "security": "tls",
       "tlsSettings": {
-        "serverName": "giantbarrel.net",
-        "fingerprint": "firefox"
+        "serverName": "xmfhlpy.com",
+        "fingerprint": "chrome"
+      }
+    }
+  },
+  {
+    "tag": "🇷🇺 LTE #3 — Premium",
+    "protocol": "vmess",
+    "settings": {
+      "vnext": [
+        {
+          "address": "185.176.204.6",
+          "port": 11371,
+          "users": [
+            {
+              "id": "5c040f1d-45db-43bd-8d46-e4950e433735",
+              "alterId": 0,
+              "security": "auto"
+            }
+          ]
+        }
+      ]
+    },
+    "streamSettings": {
+      "network": "tcp",
+      "security": "tls",
+      "tlsSettings": {
+        "serverName": "xmfhlpy.com",
+        "fingerprint": "chrome"
       }
     }
   }
