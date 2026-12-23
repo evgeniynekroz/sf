@@ -25,7 +25,7 @@
     {
       "type": "hysteria2",
       "tag": "🇩🇪 ⚡️ Германия (Hysteria 2) — Premium",
-      "server": "178.17.58.55",
+      "server": "de-tg.fastlanehosting.ru",
       "server_port": 443,
       "password": "M2NbFywBXjS9Ova8SgqRrQkp",
       "tls": {
@@ -61,7 +61,7 @@
     {
       "type": "hysteria2",
       "tag": "🇩🇪 ⚡️ Резерв #1 — Premium",
-      "server": "de-tg.fastlanehosting.ru",
+      "server": "178.17.58.55",
       "server_port": 443,
       "password": "M2NbFywBXjS9Ova8SgqRrQkp",
       "tls": {
@@ -72,19 +72,7 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇬🇧 Резерв #2 — Premium",
-      "server": "128.254.186.80",
-      "server_port": 13337,
-      "password": "900c8c92-1979-4c7c-8f2f-63e87d53d8fe",
-      "tls": {
-        "enabled": true,
-        "server_name": "uk-tube-01.stre4m.net",
-        "insecure": true
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇺🇸 Резерв #3 — Premium",
+      "tag": "🇺🇸 Резерв #2 — Premium",
       "server": "3.16.50.88",
       "server_port": 443,
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
@@ -96,13 +84,25 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇫🇷 Резерв #4 — Premium",
-      "server": "152.69.231.175",
-      "server_port": 50160,
-      "password": "1beb216e3f60aea9555dae60d219a5ca",
+      "tag": "🇫🇷 Резерв #3 — Premium",
+      "server": "62.210.124.146",
+      "server_port": 22000,
+      "password": "dongtaiwang.com",
       "tls": {
         "enabled": true,
-        "server_name": "152-69-231-175.liao.kdns.fr",
+        "server_name": "www.microsoft.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇫🇷 Резерв #4 — Premium",
+      "server": "62.210.147.2",
+      "server_port": 43115,
+      "password": "github.com/Alvin9999-newpac/fanqiang",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.microsoft.com",
         "insecure": true
       }
     },
@@ -120,7 +120,7 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇷🇺 LTE — Premium",
+      "tag": "🇷🇺 Россия LTE — FREE",
       "server": "46.8.210.117",
       "server_port": 18241,
       "password": "35d1c03e-669f-4a93-a117-645882aa4734",
@@ -146,11 +146,11 @@
         "🇸🇪 ⚡️ Швеция (Hysteria 2) — Premium",
         "🇦🇹 ⚡️ Австрия (Hysteria 2) — Premium",
         "🇩🇪 ⚡️ Резерв #1 — Premium",
-        "🇬🇧 Резерв #2 — Premium",
-        "🇺🇸 Резерв #3 — Premium",
+        "🇺🇸 Резерв #2 — Premium",
+        "🇫🇷 Резерв #3 — Premium",
         "🇫🇷 Резерв #4 — Premium",
         "🇫🇷 Резерв #5 — Premium",
-        "🇷🇺 LTE — Premium"
+        "🇷🇺 Россия LTE — FREE"
       ],
       "url": "http://cp.cloudflare.com/generate_204",
       "interval": "300s",
@@ -165,11 +165,11 @@
         "🇸🇪 ⚡️ Швеция (Hysteria 2) — Premium",
         "🇦🇹 ⚡️ Австрия (Hysteria 2) — Premium",
         "🇩🇪 ⚡️ Резерв #1 — Premium",
-        "🇬🇧 Резерв #2 — Premium",
-        "🇺🇸 Резерв #3 — Premium",
+        "🇺🇸 Резерв #2 — Premium",
+        "🇫🇷 Резерв #3 — Premium",
         "🇫🇷 Резерв #4 — Premium",
         "🇫🇷 Резерв #5 — Premium",
-        "🇷🇺 LTE — Premium",
+        "🇷🇺 Россия LTE — FREE",
         "direct"
       ],
       "default": "⚡️ Авто-выбор (Лучший пинг)"
