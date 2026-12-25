@@ -25,13 +25,25 @@
     {
       "type": "hysteria2",
       "tag": "🇩🇪 ⚡️ Германия (Hysteria 2) — Premium",
-      "server": "de-tg.fastlanehosting.ru",
+      "server": "178.17.58.55",
       "server_port": 443,
       "password": "M2NbFywBXjS9Ova8SgqRrQkp",
       "tls": {
         "enabled": true,
         "server_name": "de-tg.fastlanehosting.ru",
         "insecure": false
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇫🇮 ⚡️ Финляндия (Hysteria 2) — Premium",
+      "server": "152.234.218.131",
+      "server_port": 24446,
+      "password": "2fdf0aa3-2133-471b-a20e-c1abcf3fee74",
+      "tls": {
+        "enabled": true,
+        "server_name": "zerovpnn.duckdns.org",
+        "insecure": true
       }
     },
     {
@@ -49,7 +61,7 @@
     {
       "type": "hysteria2",
       "tag": "🇩🇪 ⚡️ Резерв #1 — Premium",
-      "server": "178.17.58.55",
+      "server": "de-tg.fastlanehosting.ru",
       "server_port": 443,
       "password": "M2NbFywBXjS9Ova8SgqRrQkp",
       "tls": {
@@ -60,19 +72,7 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇯🇵 Резерв #2 — Premium",
-      "server": "8.211.175.236",
-      "server_port": 8443,
-      "password": "u63SxILNwtrQZ7Y1ZrFaZfsA",
-      "tls": {
-        "enabled": true,
-        "server_name": "8.211.175.236",
-        "insecure": true
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇺🇸 Резерв #3 — Premium",
+      "tag": "🇺🇸 Резерв #2 — Premium",
       "server": "3.16.50.88",
       "server_port": 443,
       "password": "H7mP2xY9kJ4nQ8wR5tF6vB3z",
@@ -84,13 +84,25 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇯🇵 Резерв #4 — Premium",
+      "tag": "🇯🇵 Резерв #3 — Premium",
       "server": "185.184.223.135",
       "server_port": 443,
       "password": "9df5fd4683520f3ca1b87bf140efd3e3",
       "tls": {
         "enabled": true,
         "server_name": "bing.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇯🇵 Резерв #4 — Premium",
+      "server": "8.211.175.236",
+      "server_port": 8443,
+      "password": "u63SxILNwtrQZ7Y1ZrFaZfsA",
+      "tls": {
+        "enabled": true,
+        "server_name": "8.211.175.236",
         "insecure": true
       }
     },
@@ -131,10 +143,11 @@
       "tag": "⚡️ Авто-выбор (Лучший пинг)",
       "outbounds": [
         "🇩🇪 ⚡️ Германия (Hysteria 2) — Premium",
+        "🇫🇮 ⚡️ Финляндия (Hysteria 2) — Premium",
         "🇸🇪 ⚡️ Швеция (Hysteria 2) — Premium",
         "🇩🇪 ⚡️ Резерв #1 — Premium",
-        "🇯🇵 Резерв #2 — Premium",
-        "🇺🇸 Резерв #3 — Premium",
+        "🇺🇸 Резерв #2 — Premium",
+        "🇯🇵 Резерв #3 — Premium",
         "🇯🇵 Резерв #4 — Premium",
         "🇯🇵 Резерв #5 — Premium",
         "🇷🇺 Россия LTE — FREE"
@@ -149,10 +162,11 @@
       "outbounds": [
         "⚡️ Авто-выбор (Лучший пинг)",
         "🇩🇪 ⚡️ Германия (Hysteria 2) — Premium",
+        "🇫🇮 ⚡️ Финляндия (Hysteria 2) — Premium",
         "🇸🇪 ⚡️ Швеция (Hysteria 2) — Premium",
         "🇩🇪 ⚡️ Резерв #1 — Premium",
-        "🇯🇵 Резерв #2 — Premium",
-        "🇺🇸 Резерв #3 — Premium",
+        "🇺🇸 Резерв #2 — Premium",
+        "🇯🇵 Резерв #3 — Premium",
         "🇯🇵 Резерв #4 — Premium",
         "🇯🇵 Резерв #5 — Premium",
         "🇷🇺 Россия LTE — FREE",
