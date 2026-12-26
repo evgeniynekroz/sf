@@ -36,18 +36,6 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇫🇮 ⚡️ Финляндия (Hysteria 2) — Premium",
-      "server": "152.234.218.131",
-      "server_port": 24446,
-      "password": "2fdf0aa3-2133-471b-a20e-c1abcf3fee74",
-      "tls": {
-        "enabled": true,
-        "server_name": "zerovpnn.duckdns.org",
-        "insecure": true
-      }
-    },
-    {
-      "type": "hysteria2",
       "tag": "🇸🇪 ⚡️ Швеция (Hysteria 2) — Premium",
       "server": "50.7.38.243",
       "server_port": 443,
@@ -55,6 +43,18 @@
       "tls": {
         "enabled": true,
         "server_name": "promo.betust.net",
+        "insecure": false
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇦🇹 ⚡️ Австрия (Hysteria 2) — Premium",
+      "server": "45.89.105.8",
+      "server_port": 443,
+      "password": "cdd21509-9f2a-4835-a40f-448d2b4f1db7",
+      "tls": {
+        "enabled": true,
+        "server_name": "at-256-iiiy.tunel-to-russia.site",
         "insecure": false
       }
     },
@@ -96,14 +96,14 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇯🇵 Резерв #4 — Premium",
-      "server": "8.211.175.236",
-      "server_port": 8443,
-      "password": "u63SxILNwtrQZ7Y1ZrFaZfsA",
+      "tag": "🇷🇺 Резерв #4 — Premium",
+      "server": "74.0.60.46",
+      "server_port": 443,
+      "password": "f02a875a-844b-44ed-9052-fb122ad88473",
       "tls": {
         "enabled": true,
-        "server_name": "8.211.175.236",
-        "insecure": true
+        "server_name": "nld3.pink-service.ru",
+        "insecure": false
       }
     },
     {
@@ -143,12 +143,12 @@
       "tag": "⚡️ Авто-выбор (Лучший пинг)",
       "outbounds": [
         "🇩🇪 ⚡️ Германия (Hysteria 2) — Premium",
-        "🇫🇮 ⚡️ Финляндия (Hysteria 2) — Premium",
         "🇸🇪 ⚡️ Швеция (Hysteria 2) — Premium",
+        "🇦🇹 ⚡️ Австрия (Hysteria 2) — Premium",
         "🇩🇪 ⚡️ Резерв #1 — Premium",
         "🇺🇸 Резерв #2 — Premium",
         "🇯🇵 Резерв #3 — Premium",
-        "🇯🇵 Резерв #4 — Premium",
+        "🇷🇺 Резерв #4 — Premium",
         "🇯🇵 Резерв #5 — Premium",
         "🇷🇺 Россия LTE — FREE"
       ],
@@ -162,12 +162,12 @@
       "outbounds": [
         "⚡️ Авто-выбор (Лучший пинг)",
         "🇩🇪 ⚡️ Германия (Hysteria 2) — Premium",
-        "🇫🇮 ⚡️ Финляндия (Hysteria 2) — Premium",
         "🇸🇪 ⚡️ Швеция (Hysteria 2) — Premium",
+        "🇦🇹 ⚡️ Австрия (Hysteria 2) — Premium",
         "🇩🇪 ⚡️ Резерв #1 — Premium",
         "🇺🇸 Резерв #2 — Premium",
         "🇯🇵 Резерв #3 — Premium",
-        "🇯🇵 Резерв #4 — Premium",
+        "🇷🇺 Резерв #4 — Premium",
         "🇯🇵 Резерв #5 — Premium",
         "🇷🇺 Россия LTE — FREE",
         "direct"
