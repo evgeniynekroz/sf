@@ -25,7 +25,7 @@
     {
       "type": "hysteria2",
       "tag": "🇩🇪 ⚡️ Германия (Hysteria 2) — Premium",
-      "server": "de-tg.fastlanehosting.ru",
+      "server": "178.17.58.55",
       "server_port": 443,
       "password": "M2NbFywBXjS9Ova8SgqRrQkp",
       "tls": {
@@ -84,7 +84,19 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇳🇱 ⚡️ Резерв #3 — Premium",
+      "tag": "🇬🇧 Резерв #3 — Premium",
+      "server": "23.81.37.216",
+      "server_port": 2443,
+      "password": "b652305a-0c63-4527-8cb3-0ea582076124",
+      "tls": {
+        "enabled": true,
+        "server_name": "wa.freeguard.org",
+        "insecure": false
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇳🇱 ⚡️ Резерв #4 — Premium",
       "server": "171.22.183.158",
       "server_port": 42848,
       "password": "04920673-035c-410d-94e4-5b1469d3fb6f",
@@ -96,20 +108,8 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇫🇷 Резерв #4 — Premium",
-      "server": "62.210.7.139",
-      "server_port": 60111,
-      "password": "github.com/Alvin9999-newpac/fanqiang",
-      "tls": {
-        "enabled": true,
-        "server_name": "bing.com",
-        "insecure": true
-      }
-    },
-    {
-      "type": "hysteria2",
       "tag": "🇩🇪 ⚡️ Резерв #5 — Premium",
-      "server": "178.17.58.55",
+      "server": "de-tg.fastlanehosting.ru",
       "server_port": 443,
       "password": "M2NbFywBXjS9Ova8SgqRrQkp",
       "tls": {
@@ -147,8 +147,8 @@
         "🇦🇹 ⚡️ Австрия (Hysteria 2) — Premium",
         "🇺🇸 Резерв #1 — Premium",
         "🇺🇸 Резерв #2 — Premium",
-        "🇳🇱 ⚡️ Резерв #3 — Premium",
-        "🇫🇷 Резерв #4 — Premium",
+        "🇬🇧 Резерв #3 — Premium",
+        "🇳🇱 ⚡️ Резерв #4 — Premium",
         "🇩🇪 ⚡️ Резерв #5 — Premium",
         "🇷🇺 Россия LTE — FREE"
       ],
@@ -166,8 +166,8 @@
         "🇦🇹 ⚡️ Австрия (Hysteria 2) — Premium",
         "🇺🇸 Резерв #1 — Premium",
         "🇺🇸 Резерв #2 — Premium",
-        "🇳🇱 ⚡️ Резерв #3 — Premium",
-        "🇫🇷 Резерв #4 — Premium",
+        "🇬🇧 Резерв #3 — Premium",
+        "🇳🇱 ⚡️ Резерв #4 — Premium",
         "🇩🇪 ⚡️ Резерв #5 — Premium",
         "🇷🇺 Россия LTE — FREE",
         "direct"
