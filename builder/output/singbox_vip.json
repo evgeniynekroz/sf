@@ -25,7 +25,7 @@
     {
       "type": "hysteria2",
       "tag": "🇩🇪 ⚡️ Германия (Hysteria 2) — Premium",
-      "server": "178.17.58.55",
+      "server": "de-tg.fastlanehosting.ru",
       "server_port": 443,
       "password": "M2NbFywBXjS9Ova8SgqRrQkp",
       "tls": {
@@ -37,7 +37,7 @@
     {
       "type": "hysteria2",
       "tag": "🇫🇮 ⚡️ Финляндия (Hysteria 2) — Premium",
-      "server": "152.234.218.131",
+      "server": "31.76.19.245",
       "server_port": 24446,
       "password": "2fdf0aa3-2133-471b-a20e-c1abcf3fee74",
       "tls": {
@@ -61,18 +61,6 @@
     {
       "type": "hysteria2",
       "tag": "🇺🇸 Резерв #1 — Premium",
-      "server": "51.81.87.73",
-      "server_port": 2443,
-      "password": "b652305a-0c63-4527-8cb3-0ea582076124",
-      "tls": {
-        "enabled": true,
-        "server_name": "rs6.freeguard.org",
-        "insecure": false
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇺🇸 Резерв #2 — Premium",
       "server": "209.50.228.248",
       "server_port": 2443,
       "password": "b652305a-0c63-4527-8cb3-0ea582076124",
@@ -84,7 +72,7 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇳🇱 ⚡️ Резерв #3 — Premium",
+      "tag": "🇳🇱 ⚡️ Резерв #2 — Premium",
       "server": "171.22.183.158",
       "server_port": 42848,
       "password": "04920673-035c-410d-94e4-5b1469d3fb6f",
@@ -96,26 +84,38 @@
     },
     {
       "type": "hysteria2",
-      "tag": "🇮🇹 Резерв #4 — Premium",
-      "server": "130.78.30.86",
-      "server_port": 8445,
-      "password": "fuONZkOyTqFgecj0pfrlpP12",
-      "tls": {
-        "enabled": true,
-        "server_name": "app.cdninkerov.ru",
-        "insecure": false
-      }
-    },
-    {
-      "type": "hysteria2",
-      "tag": "🇩🇪 ⚡️ Резерв #5 — Premium",
-      "server": "de-tg.fastlanehosting.ru",
+      "tag": "🇩🇪 ⚡️ Резерв #3 — Premium",
+      "server": "178.17.58.55",
       "server_port": 443,
       "password": "M2NbFywBXjS9Ova8SgqRrQkp",
       "tls": {
         "enabled": true,
         "server_name": "de-tg.fastlanehosting.ru",
         "insecure": false
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇨🇭 Резерв #4 — Premium",
+      "server": "140.238.213.114",
+      "server_port": 50160,
+      "password": "84a506ca5aca505696a454d828420b3f",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.bing.com",
+        "insecure": true
+      }
+    },
+    {
+      "type": "hysteria2",
+      "tag": "🇯🇵 Резерв #5 — Premium",
+      "server": "8.211.175.236",
+      "server_port": 8443,
+      "password": "u63SxILNwtrQZ7Y1ZrFaZfsA",
+      "tls": {
+        "enabled": true,
+        "server_name": "8.211.175.236",
+        "insecure": true
       }
     },
     {
@@ -146,10 +146,10 @@
         "🇫🇮 ⚡️ Финляндия (Hysteria 2) — Premium",
         "🇸🇪 ⚡️ Швеция (Hysteria 2) — Premium",
         "🇺🇸 Резерв #1 — Premium",
-        "🇺🇸 Резерв #2 — Premium",
-        "🇳🇱 ⚡️ Резерв #3 — Premium",
-        "🇮🇹 Резерв #4 — Premium",
-        "🇩🇪 ⚡️ Резерв #5 — Premium",
+        "🇳🇱 ⚡️ Резерв #2 — Premium",
+        "🇩🇪 ⚡️ Резерв #3 — Premium",
+        "🇨🇭 Резерв #4 — Premium",
+        "🇯🇵 Резерв #5 — Premium",
         "🇷🇺 Россия LTE — FREE"
       ],
       "url": "http://cp.cloudflare.com/generate_204",
@@ -165,10 +165,10 @@
         "🇫🇮 ⚡️ Финляндия (Hysteria 2) — Premium",
         "🇸🇪 ⚡️ Швеция (Hysteria 2) — Premium",
         "🇺🇸 Резерв #1 — Premium",
-        "🇺🇸 Резерв #2 — Premium",
-        "🇳🇱 ⚡️ Резерв #3 — Premium",
-        "🇮🇹 Резерв #4 — Premium",
-        "🇩🇪 ⚡️ Резерв #5 — Premium",
+        "🇳🇱 ⚡️ Резерв #2 — Premium",
+        "🇩🇪 ⚡️ Резерв #3 — Premium",
+        "🇨🇭 Резерв #4 — Premium",
+        "🇯🇵 Резерв #5 — Premium",
         "🇷🇺 Россия LTE — FREE",
         "direct"
       ],
